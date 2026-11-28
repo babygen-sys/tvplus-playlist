@@ -4,11 +4,6 @@
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
 https://vod1.stream25.com/The-Mosquito-Bowl-2026-tha.mp4.m3u8
 
-#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202611/movie/c16751a65e313897f24d060ea3f0ba2c.jpg",เกมเดิมพันชีวิต The Mosquito Bowl (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://bbk100.xyz/
-https://ezslot-video.s3.ap-southeast-1.amazonaws.com/intro/entry_web-ezmovie2.m3u8?v=1
-
 #EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202611/movie/455f8841d90a36d7b5f4ff7ebef2102a.jpg", Ebenezer (2026) เอเบนีเซอร์และคืนคริสต์มาส
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
