@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg" group-title="ซีรีย์",เทสซีรีย์ 01
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+
 #EXTINF:-1 group-title="ซีรีย์" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202611/movie/6aade63e16813f654e4798f1deb23fc3.jpg", EP 1 - Season 3 Percy Jackson And The Olympians (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
