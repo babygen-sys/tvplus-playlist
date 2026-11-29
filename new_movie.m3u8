@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg" group-title="หนังใหม่",เทสหนังใหม่ 01
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+
 #EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202611/movie/24ec3c9a70b9a8f902686f7ce9d1b31d.jpg", Street Fighter (2026) สตรีท ไฟเตอร์
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
