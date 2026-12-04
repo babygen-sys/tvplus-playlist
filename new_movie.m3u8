@@ -1,7 +1,5 @@
 #EXTM3U
 
-#EXTM3U
-
 #EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/4ad85bb56215d4484b629c6709d91080.jpg", The Eyes (2026) ในตาฆาตกร
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
