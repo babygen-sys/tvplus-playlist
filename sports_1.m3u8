@@ -6,16 +6,12 @@
 #EXTINF:-1 tvg-id="Liverpool.uk" tvg-logo="https://i.postimg.cc/QdjMtvY9/IMG-4089.png" group-title="ช่อง SPORTS - 1",LFC TV 
 #EXTVLCOPT:network-caching=1000
 https://api.plus-server.sbs/play.php?key=1234&mac_id=1312823&portal=_light2
-
 #EXTINF:-1 tvg-id="Manchester.uk" tvg-logo="https://i.postimg.cc/MH1YqfC2/IMG-2961.png" group-title="ช่อง SPORTS - 1",MUTV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://new-player.greenvora.net/
-#https://bee.kesufuk.workers.dev/index.m3u8?id=MUTV
-
+#EXTVLCOPT:network-caching=1000
+https://api.plus-server.sbs/play.php?key=1234&mac_id=1312824&portal=_light2
 #EXTINF:-1 tvg-id="Manchester.uk" tvg-logo="https://i.postimg.cc/MH1YqfC2/IMG-2961.png" group-title="ช่อง SPORTS - 1",MUTV 
-#EXTVLCOPT:http-origin=https://www.pdtvhd.com
-#EXTVLCOPT:http-referrer=https://www.pdtvhd.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
 https://live.pdtvhd.com/hls/MUTV.m3u8
 
 http://api.plus-server.sbs/play.php?key=1234&ch=mutv
@@ -26,19 +22,15 @@ https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/a
 #EXTVLCOPT:network-caching=1000
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 
-
-
 # --------------------------------  astro 
-
-
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5a/Astro_Football_%282024%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="ช่อง SPORTS - 1",astro football
 #EXTVLCOPT:network-caching=1000
-https://api.plus-server.sbs/play.php?key=1234&portal=_tbtv&mac_id=115618
+#https://api.plus-server.sbs/play.php?key=1234&portal=_tbtv&mac_id=115618
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/be/Astro_Premier_League_2_%282024%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="ช่อง SPORTS - 1",astro premier league 2 
 #EXTVLCOPT:network-caching=1000
-https://api.plus-server.sbs/play.php?key=1234&portal=_tbtv&mac_id=115616
+#https://api.plus-server.sbs/play.php?key=1234&portal=_tbtv&mac_id=115616
 
 
 
@@ -47,19 +39,19 @@ https://api.plus-server.sbs/play.php?key=1234&portal=_tbtv&mac_id=115616
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d2/Setanta_Sports_1_2019.png/revision/latest?cb=20220714215318" group-title="ช่อง SPORTS - 1", Setanta Sports 1 HD
 #EXTVLCOPT:network-caching=1000
-http://stream.mcquack.net/234/index.m3u8
+#http://stream.mcquack.net/234/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/ujxkqz1589620867.png" group-title="ช่อง SPORTS - 1", Setanta Sports 2 HD
 #EXTVLCOPT:network-caching=1000
-http://stream.mcquack.net/235/index.m3u8
+#http://stream.mcquack.net/235/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://divisport.tv/wp-content/webp-express/webp-images/uploads/2023/04/Logo-header.png.webp" group-title="ช่อง SPORTS - 1", DiVi Sport
 #EXTVLCOPT:network-caching=1000
-http://stream.mcquack.net/457/index.m3u8
+#http://stream.mcquack.net/457/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Go3_Sport.svg/revision/latest/scale-to-width-down/200?cb=20230810135847" group-title="ช่อง SPORTS - 1",Go3 Sport 1
 #EXTVLCOPT:network-caching=1000
-http://stream.mcquack.net/416/index.m3u8
+#http://stream.mcquack.net/416/index.m3u8
 
 
 #--------------------------------------- SPOTV  HD / akamaized.net 
@@ -70,7 +62,7 @@ http://stream.mcquack.net/416/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e
-https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
+#https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/babygen-sys/yut/main/spotv_2.png" group-title="ช่อง SPORTS - 1",SPOTV 2 HD
@@ -78,7 +70,7 @@ https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7eea72d6075245a99ee3255603d58853:6848ef60575579bf4d415db1032153ed
-https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_spotv2hd.mpd
+#https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_spotv2hd.mpd
 
 
 
