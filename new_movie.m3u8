@@ -1,5 +1,41 @@
 #EXTM3U
 
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/539cd10f6684220690504dc60118736a.jpg", V (2026) ปืนเปล่าท้าชะตา
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/V-2026-tha.mp4.m3u8
+
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/929120c384181efb24cae8608f71ad0d.jpg", The Man with the Bag (2026) ชายใจดีกับถุงวิเศษ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/The-Man-with-the-Bag-2026-tha.mp4.m3u8
+
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/897bc126eff7b687ed8f3e4e99699cd1.jpg", ธูป เที่ยงคืน วิญญาณ (2026) Midnight Incense
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/Midnight-Incense-2026-tha.mp4.m3u8
+
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/b6bf500f5d6bfbc667ea4498fb0a84d1.jpg", Clayface (2026) เคลย์เฟซ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/Clayface-2026-tha.mp4.m3u8
+
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/eb9290ca01dc006e8227826619bef445.jpg", ปีนเกลียว (2025) Peen Kleaw
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/Peen-Kleaw-2025-tha.mp4.m3u8
+
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202611/movie/d65618a42adaf5aeb13206a396eb031b.jpg", How to Rob a Bank (2026) สูตรโกงปล้นแบงก์
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/How-to-Rob-a-Bank-2026-V2-tha.mp4.m3u8
+
 #EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202612/movie/a77b7f2e1fa05a221951f2f0ee54f443.jpg", Pressure (2026) แรงกดดัน
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
