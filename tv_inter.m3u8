@@ -10,6 +10,16 @@ http://49.0.64.96:8007/AMAZING
 #EXTINF:-1 tvg-id="FW.th" tvg-logo="https://i.postimg.cc/XvhXpRSc/IMG-2613.png" group-title="ช่องทีวีต่างประเทศ",Gags
 https://distributionsjustepourrire-justforlaughsgags-1-us.tcl.wurl.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/2111837eaa854443fe6757005d88160e.png" group-title="ช่องทีวีต่างประเทศ",Classic TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/
+#EXTVLCOPT:http-origin=https://gia.tv
+https://rpn.bozztv.com/gusa/gusa-comedyclassics/tracks-v1a1/index.m3u8
+
+#EXTINF:-1 group-title="ช่องทีวีต่างประเทศ" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11163_dark_360w_270h.png",Paramount Network
+#EXTVLCOPT:http-referrer=
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/41/Rock_Action.png/revision/latest?cb=20221212024829" group-title="ช่องทีวีต่างประเทศ",Rock Action
 #EXTVLCOPT:http-user-agent=libmpv
 http://3bb.engatetv.com:25461/live/hstn/line/88.m3u8
@@ -103,7 +113,7 @@ http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 
 
-### --- KIDS --- ###
+### ---------------------------------------------------------- KIDS ---------------------------------------------------------- ###
 
 #EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2024/09/Cartoonito-Logo-2018.png" group-title="ช่องทีวีต่างประเทศ",CARTOONITO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
@@ -115,28 +125,7 @@ https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs15
 
-#EXTINF:-1 tvg-id="channel1" tvg-logo="https://raw.githubusercontent.com/babygen-sys/yut/main/Boomerang_2025.png" group-title="ช่องทีวีต่างประเทศ",Boom 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="Fuck.th" tvg-logo="https://i.postimg.cc/7LGkYBbv/IMG-2946.png" group-title="ช่องทีวีต่างประเทศ",Cartoon
-#http://49.0.64.96:8007/Cartoonumi
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/Nicktoons_Splat.png/revision/latest/scale-to-width-down/250?cb=20240501141956" group-title="ช่องทีวีต่างประเทศ", Nicktoons
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
-#EXTVLCOPT:http-origin=https://canale-tv.net
-#EXTVLCOPT:http-referrer=https://canale-tv.net/
-#https://atlantida1.aquax1.cfd/niktuun/usergendxt7r9CxGrnd.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/79/Nickelodeon_Junior_France_splat_logo.png/revision/latest/scale-to-width-down/250?cb=20241015185130" group-title="ช่องทีวีต่างประเทศ",Nickelodeon Junior
-http://151.80.18.177:86/Nickelodeon_Junior/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/78/Nick_Jr._Splat_2023.png/revision/latest/scale-to-width-down/150?cb=20241015184948" group-title="ช่องทีวีต่างประเทศ",Nick Jr
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
-#EXTVLCOPT:http-origin=https://canale-tv.net
-#EXTVLCOPT:http-referrer=https://canale-tv.net/
-https://galandriel1.thobias11.cfd/nicjr/usergendxl2c8nd.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="ช่องทีวีต่างประเทศ",Nikky
+#EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/nick-logo-png-22.png" group-title="ช่องทีวีต่างประเทศ",Nikky
 #EXTVLCOPT:http-user-agent=libmpv
 http://3bb.engatetv.com:25461/live/hstn/line/133.m3u8
 
@@ -144,7 +133,25 @@ http://3bb.engatetv.com:25461/live/hstn/line/133.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://iptv-web.app/
 #EXTVLCOPT:http-origin=https://iptv-web.app
-https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
+#https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/db06e1ee478a77174fd153b4ea8e115b.jpg.jpg" group-title="ช่องทีวีต่างประเทศ",TVS Cartoon Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/
+#EXTVLCOPT:http-origin=https://gia.tv
+https://rpn.bozztv.com/gusa/gusa-iread2know/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/11e1a3a2546d43083422a7f1e403d480.jpg" group-title="ช่องทีวีต่างประเทศ",iRead2Know
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/
+#EXTVLCOPT:http-origin=https://gia.tv
+https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/392d658a3b091dae4114aaead80f1e1b.jpg" group-title="ช่องทีวีต่างประเทศ",Cartoon Classics
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/
+#EXTVLCOPT:http-origin=https://gia.tv
+https://rpn.bozztv.com/gusa/gusa-cartoonclassics/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://img.favpng.com/5/8/13/pbs-kids-wucf-tv-television-logo-png-favpng-mMzezKqMk1yCDshRnKTCBUxRF.jpg" group-title="ช่องทีวีต่างประเทศ",PBS Kids
 #EXTVLCOPT:network-caching=1000
@@ -175,7 +182,6 @@ https://the-pet-collective-international-in.samsung.wurl.tv/3000.m3u8
 #EXTINF:-1 tvg-id="PetClubTV.us" tvg-name="PetClub TV" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="ช่องทีวีต่างประเทศ",PetClub TV2
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
 
-
 #EXTINF:-1 group-title="ช่องทีวีต่างประเทศ" tvg-lo.jpg",Wild Stuff
 #EXTVLCOPT:http-user-agent=libmpv
 http://3bb.engatetv.com:25461/live/hstn/line/98.m3u8
@@ -183,14 +189,15 @@ http://3bb.engatetv.com:25461/live/hstn/line/98.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SkpFpW4.png" group-title="ช่องทีวีต่างประเทศ",Animal Planet
 https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8
 
-#EXTINF:-1 tvg-id="WildEarth.uk" tvg-logo="https://i.imgur.com/Vhv5gjN.png" group-title="ช่องทีวีต่างประเทศ",WildEarth
+#EXTINF:-1 tvg-id="WildEarth.uk" tvg-logo="https://i.imgur.com/Vhv5gjN.png" group-title="ช่องทีวีต่างประเทศ",Wild Earth
 https://wildearth-xumo.amagi.tv/master.m3u8
+#https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+
+#EXTINF:-1 group-title="ช่องทีวีต่างประเทศ" tvg-logo="https://cdn.skymedia.co.uk/wp-content/uploads/2016/01/NAT-GEO-WILD-2020.png",Wild TV
+https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 
 #EXTINF:-1 tvg-logo="https://s1.dmcdn.net/u/9xaI81ZyFLQYtS0cg/240x240" group-title="ช่องทีวีต่างประเทศ",BBC EARTH
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
-#EXTVLCOPT:http-origin=https://canale-tv.net
-#EXTVLCOPT:http-referrer=https://canale-tv.net/
-#https://iron1.jarvisx1.cfd/ert/usergenrx8ofzq1kr.m3u8
+https://amg00793-bbcstudios-amg00793c3-lg-us-2528.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearta-lgus/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UcAwBep.png" group-title="ช่องทีวีต่างประเทศ",UN Web TV
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
