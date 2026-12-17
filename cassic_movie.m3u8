@@ -322,6 +322,115 @@ http://aplay.tv/playlist/media_th_004U0114.m3u8
 http://aplay.tv/playlist/media_th_004X0009.m3u8
 
 
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004U0130.jpg" group-title="Movie",มฤตยูงาบ THE BAYOU EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/THE_BAYOU_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004U0130.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0005.jpg" group-title="Movie",Vampire Cleanup Department EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Vampire_Cleanup_Department_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0005.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0001.jpg" group-title="Movie",Kung Fu League EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Kung_Fu_League_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0001.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0187.jpg" group-title="Movie",Two Thumbs Up EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Two_Thumbs_Up_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0187.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0185.jpg" group-title="Movie",As the Light Goes Out EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/As_the_Light_Goes_Out_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0185.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0163.jpg" group-title="Movie",Chronicles of the Ghostly Tribe EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Chronicles_of_the_Ghostly_Tribe_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0163.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0201.jpg" group-title="Movie",Dee Renjies Burning Sky Extraordinary Fire EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Dee_Renjies_Burning_Sky_Extraordinary_Fire_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0201.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0205.jpg" group-title="Movie",Tracing Shadow EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Tracing_Shadow_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0205.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0003.jpg" group-title="Movie",Scars of Nanking EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Scars_of_Nanking_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0003.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0193.jpg" group-title="Movie",7 ASSASSINS EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/7_ASSASSINS_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0193.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0199.jpg" group-title="Movie",Taoist Priest EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Taoist_Priest_2021_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0199.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0209.jpg" group-title="Movie",Zhong Kui Exorcism EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Zhong_Kui_Exorcism_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0209.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0155.jpg" group-title="Movie",MULAN EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/MULAN_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0155.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0157.jpg" group-title="Movie",VANISHED MURDERER EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/VANISHED_MURDERER_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0157.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0197.jpg" group-title="Movie",The lost bladesman EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_lost_bladesman_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0197.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0191.jpg" group-title="Movie",Caught in time EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Caught_in_time_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0191.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0189.jpg" group-title="Movie",The GREAT MAGICIAN EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_GREAT_MAGICIAN_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0189.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0207.jpg" group-title="Movie",The Mask of Shura of Fire Cloud EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Final_Blade_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0207.m3u8
+
 #EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0015.jpg" group-title="Movie",Lady Detective Shadow EP.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Lady_Detective_Shadow_EP.1.html?media_language=th
