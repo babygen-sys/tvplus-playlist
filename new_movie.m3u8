@@ -1,5 +1,23 @@
 #EXTM3U
 
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/868a72196720c5ff441b8466df950ea1.jpg", ประเสริฐ (2026) Prasert
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/Prasert-2026-V1-tha.mp4.m3u8
+
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202608/movie/02e40957c58f910f5c041242b1d89966.jpg", Lucky Strike (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/Lucky-Strike-2026-tha.mp4.m3u8
+
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202603/movie/5670a5aa5125fed7846d4fcea9b9e728.jpg", World Breaker (2025) มฤตยูแหวกโลก
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/World-Breaker-2025-tha.mp4.m3u8
+
 #EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/539cd10f6684220690504dc60118736a.jpg", V (2026) ปืนเปล่าท้าชะตา
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
