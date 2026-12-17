@@ -125,6 +125,9 @@ https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs15
 
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/78/Nick_Jr._Splat_2023.png/revision/latest/scale-to-width-down/150?cb=20241015184948" group-title="ช่องการ์ตูน",Nick Jr
+http://mag.tivi-one-iptv.net:80/play/live.php?mac=00:1A:79:00:2D:61&stream=1341&extension=ts&play_token=VHCwWv5aYL
+
 #EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/nick-logo-png-22.png" group-title="ช่องทีวีต่างประเทศ",Nikky
 #EXTVLCOPT:http-user-agent=libmpv
 http://3bb.engatetv.com:25461/live/hstn/line/133.m3u8
