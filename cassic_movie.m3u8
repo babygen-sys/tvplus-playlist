@@ -1,6 +1,6 @@
 #EXTM3U
 
-# ==========================================================================================================================================
+# ================================================================================= หนังไทยเก่า / aplay.tv
 
 
 #EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0049.jpg" group-title="Movie",สิงห์เดี่ยวดงนักเลง
@@ -299,8 +299,229 @@ http://aplay.tv/playlist/media_th_004W0001.m3u8
 
 
 
+================================================================================= หนังจีนเิเวียเก่า / aplay.tv
 
-# =========================================================================================================
+#EXTM3U
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0015.jpg" group-title="Movie",Lady Detective Shadow EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Lady_Detective_Shadow_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0015.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0036.jpg" group-title="Movie",กระบี่คู่กู้บัลลังก์ The Emperor Sword EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Emperor_Sword_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0036.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0035.jpg" group-title="Movie",กระบี่คู่กู้บัลลังก์ The Emperor Sword EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Emperor_Sword_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0035.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0034.jpg" group-title="Movie",ตี๋เหรินเจี๋ย ไขคดีลับที่ฉางอัน Detective Dee: Murder in Chang An EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Detective_Dee_Murder_in_Chang_An_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0034.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0033.jpg" group-title="Movie",ตี๋เหรินเจี๋ย ไขคดีลับที่ฉางอัน Detective Dee: Murder in Chang An EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Detective_Dee_Murder_in_Chang_An_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0033.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0032.jpg" group-title="Movie",ตี๋เหรินเจี๋ย ทลายอาณาจักรหนู Detective Dee Rats Invasion EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Detective_Dee_Rats_Invasion_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0032.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0031.jpg" group-title="Movie",ตี๋เหรินเจี๋ย ทลายอาณาจักรหนู Detective Dee Rats Invasion EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Detective_Dee_Rats_Invasion_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0031.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0030.jpg" group-title="Movie",โหลวหลาน ตำนานเมืองผีดิบ The Legend of Loulan Ghost Army EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Legend_of_Loulan_Ghost_Army_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0030.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0029.jpg" group-title="Movie",โหลวหลาน ตำนานเมืองผีดิบ The Legend of Loulan Ghost Army EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Legend_of_Loulan_Ghost_Army_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0029.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0028.jpg" group-title="Movie",ล่าคําสาป เขาวงกต Mojin: Ghost Blows The Lamp of the Longling Temple EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Mojin_Ghost_Blows_The_Lamp_of_the_Longling_Temple_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0028.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0027.jpg" group-title="Movie",ล่าคําสาป เขาวงกต Mojin: Ghost Blows The Lamp of the Longling Temple EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Mojin_Ghost_Blows_The_Lamp_of_the_Longling_Temple_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0027.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0026.jpg" group-title="Movie",ตะลุยล่า แมงมุมสีทอง Golden Spider City EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Golden_Spider_City_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0026.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0025.jpg" group-title="Movie",ตะลุยล่า แมงมุมสีทอง Golden Spider City EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Golden_Spider_City_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0025.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0024.jpg" group-title="Movie",วันคัท ซอมบี้งับๆๆๆ One Cut of The Dead EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/One_Cut_of_The_Dead_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0024.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0023.jpg" group-title="Movie",วันคัท ซอมบี้งับๆๆๆ One Cut of The Dead EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/One_Cut_of_The_Dead_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0023.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0022.jpg" group-title="Movie",ยุทธจักรอสูรยักษ์สะท้านฟ้า Kung Fu Monster EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Kung_Fu_Monster_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0022.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0021.jpg" group-title="Movie",ยุทธจักรอสูรยักษ์สะท้านฟ้า Kung Fu Monster EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Kung_Fu_Monster_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0021.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0020.jpg" group-title="Movie",Legend of the ancient swords EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%99%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%AB%E0%B8%A7%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%B4%E0%B8%A0%E0%B8%9E%E0%B8%AA%E0%B8%A2%E0%B8%9A%E0%B8%9F%E0%B9%89%E0%B8%B2_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0020.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0019.jpg" group-title="Movie",Legend of the ancient swords EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Legend_of_the_ancient_swords_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0019.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0018.jpg" group-title="Movie",Dark soul EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Dark_soul_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0018.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0017.jpg" group-title="Movie",Dark soul EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Dark_soul_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0017.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0016.jpg" group-title="Movie",Lady Detective Shadow EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Lady_Detective_Shadow_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0016.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0014.jpg" group-title="Movie",MONSTER EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/MONSTER_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0014.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0013.jpg" group-title="Movie",MONSTER EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/MONSTER_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0013.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0012.jpg" group-title="Movie",Genghis Khan EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Genghis_Khan_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0012.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0011.jpg" group-title="Movie",Genghis Khan EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Genghis_Khan_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0011.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0010.jpg" group-title="Movie",The Unity of Heroes EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Unity_of_Heroes_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0010.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0009.jpg" group-title="Movie",The Unity of Heroes EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Unity_of_Heroes_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0009.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0008.jpg" group-title="Movie",The Bravest Escort Group EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Bravest_Escort_Group_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0008.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0007.jpg" group-title="Movie",The Bravest Escort Group EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Bravest_Escort_Group_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0007.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0006.jpg" group-title="Movie",Vampire Cleanup Department EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Vampire_Cleanup_Department_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0006.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0005.jpg" group-title="Movie",Vampire Cleanup Department EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Vampire_Cleanup_Department_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0005.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0004.jpg" group-title="Movie",Scars of Nanking EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Scars_of_Nanking_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0004.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0003.jpg" group-title="Movie",Scars of Nanking EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Scars_of_Nanking_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0003.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0002.jpg" group-title="Movie",Kung Fu League EP.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Kung_Fu_League_EP.2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/trailer_004X0002.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0001.jpg" group-title="Movie",Kung Fu League EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Kung_Fu_League_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0001.m3u8
+
+
+
+# =================================================================================    หนังฝรั่งเก่า / gia.tv  
+
 
 
 #EXTINF:-1 tvg-logo="https://gia.tv/images/vod-g.png" group-title="Movie",Nazi Concentration and Prison Camps
