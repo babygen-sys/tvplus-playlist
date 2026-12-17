@@ -139,43 +139,14 @@ https://gia.tv/data/movies/admin/publicmovies/kentucky_blue_streak1935/kentucky_
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=X%20Marks%20the%20Spot
 https://gia.tv/data/movies/admin/publicmovies/x_marks_the_spot/x_marks_the_spot.m3u8
-
 #EXTINF:-1 tvg-logo="https://gia.tv/images/vod-g.png" group-title="Movie",Roar of the Press
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Crime&v=Roar%20of%20the%20Press
 https://gia.tv/data/movies/admin/publicmovies/roar_of_the_press/roar_of_the_press.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/86f629525b00eed69c86641b4115eeb3.png?1797479388" group-title="Movie",The Iron Mask
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=The%20Iron%20Mask
-https://gia.tv/data/movies/admin/publicmovies/iron_mask/iron_mask.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/669368b4c06976f834260e2c474c59e8.png?1797479389" group-title="Movie",Isle of Destiny
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Isle%20of%20Destiny
-https://gia.tv/data/movies/admin/publicmovies/isle_of_destiny/isle_of_destiny.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/1a1b2e6134abfd351f18b2acadbf777a.png?1797479389" group-title="Movie",Jungle Man-Eaters
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Jungle%20Man-Eaters
 https://gia.tv/data/movies/admin/publicmovies/jungle_man/jungle_man.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTMyNTY0NTY3Ml5BMl5BanBnXkFtZTcwODcwNzgyMQ@@._V1_SX300.jpg" group-title="Movie",The Last Alarm
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=The%20Last%20Alarm
-https://gia.tv/data/movies/admin/publicmovies/last_alarm/last_alarm.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/18d8e964e861dfa355bf736effb46e76.png?1797479390" group-title="Movie",Laughing at Life
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Laughing%20at%20Life
-https://gia.tv/data/movies/admin/publicmovies/laughing_at_life/laughing_at_life.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/cf536f4febcfb9fca8a91b2f0af633b2.png?1797479390" group-title="Movie",Lawless Land
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Lawless%20Land
-https://gia.tv/data/movies/admin/publicmovies/lawless_land/lawless_land.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTYwODg0OTgzN15BMl5BanBnXkFtZTYwMTAwMjg5._V1_SX300.jpg" group-title="Movie",Lost in the Stratosphere
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Lost%20in%20the%20Stratosphere
-https://gia.tv/data/movies/admin/publicmovies/lost_in_the_stratosphere/lost_in_the_stratosphere.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/245d9af6ee56fa9633fcd010f8a74051.png?1797479391" group-title="Movie",The Lost World
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=The%20Lost%20World
-https://gia.tv/data/movies/admin/publicmovies/lost_world/lost_world.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQyMjg2NTkzNV5BMl5BanBnXkFtZTgwODMwMDkwMzE@._V1_SX300.jpg" group-title="Movie",Mr. Reckless
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Mr.%20Reckless
@@ -184,14 +155,6 @@ https://gia.tv/data/movies/admin/publicmovies/mr_reckless/mr_reckless.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Murder%20on%20the%20High%20Seas
 https://gia.tv/data/movies/admin/publicmovies/murder_on_the_high_seas/murder_on_the_high_seas.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/329e2e9f4e8968f7c3c8597e25d4ee60.png?1797479392" group-title="Movie",The New Adventures of Tarzan
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=The%20New%20Adventures%20of%20Tarzan
-https://gia.tv/data/movies/admin/publicmovies/new_adventures_of_tarzan/new_adventures_of_tarzan.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQ4MzEyMjEyNF5BMl5BanBnXkFtZTcwMDk3MjE5Mw@@._V1_SX300.jpg" group-title="Movie",Paradise Express
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Paradise%20Express
-https://gia.tv/data/movies/admin/publicmovies/paradise_express/paradise_express.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/e963fe11b6c83c0a5fb537419fe3b5d3.png?1797479392" group-title="Movie",Paradise Isle
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Paradise%20Isle
@@ -224,42 +187,18 @@ https://gia.tv/data/movies/admin/publicmovies/she_gods_of_shark_reef/she_gods_of
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Sherlock%20Holmes%20and%20the%20Secret%20Weapon
 https://gia.tv/data/movies/admin/publicmovies/sherlock_holmes_and_the_secret_weapon/sherlock_holmes_and_the_secret_weapon.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/45de96cd10a63701499ffd0a52cbdadb.jpg?1797479396" group-title="Movie",Sky Patrol
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Sky%20Patrol
-https://gia.tv/data/movies/admin/publicmovies/sky_patrol/sky_patrol.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/d764bc7315275caa19cb5d2bf8051d5e.png?1797479396" group-title="Movie",Slander House
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Slander%20House
 https://gia.tv/data/movies/admin/publicmovies/slander_house/slander_house.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/6a448ca89f6f772d824ba9864530a67e.png?1797479396" group-title="Movie",Songs and Saddles
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Songs%20and%20Saddles
-https://gia.tv/data/movies/admin/publicmovies/songs_and_saddles/songs_and_saddles.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/3d33571165a8d9d8c129ba74653301cb.png?1797479397" group-title="Movie",Tarzan and the Green Goddess
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Tarzan%20and%20the%20Green%20Goddess
-https://gia.tv/data/movies/admin/publicmovies/tarzan_and_the_green_goddess/tarzan_and_the_green_goddess.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/378442604c04873e1b17ea35ad2968dc.png?1797479397" group-title="Movie",Million Dollar Kid
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Million%20Dollar%20Kid
 https://gia.tv/data/movies/admin/publicmovies/the_million_dollar_kid/the_million_dollar_kid.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/31815b7b35008ea4d2db6740480c2ce5.png?1797479397" group-title="Movie",Water Rustlers
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Water%20Rustlers
-https://gia.tv/data/movies/admin/publicmovies/water_rustlers/water_rustlers.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYmRjNWMxOWQtOGY2Yi00NjQ2LWFiZWQtYTRiNjUyZDRhOTYzL2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyNTEwNDcxNDc@._V1_SX300.jpg" group-title="Movie",West of the Divide
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=West%20of%20the%20Divide
-https://gia.tv/data/movies/admin/publicmovies/west_of_the_divide/west_of_the_divide.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/ddebdc751c4702ed5bc6115aeeb27fa4.png?1797479398" group-title="Movie",Windjammer
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Windjammer
 https://gia.tv/data/movies/admin/publicmovies/windjammer/windjammer.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZTBiZmMzYWUtMzc3OC00ZmM2LWFiZmYtODIzMGZiOWIyZmQ0XkEyXkFqcGc@._V1_SX300.jpg" group-title="Movie",State Department: File 649
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=State%20Department:%20File%20649
-https://gia.tv/data/movies/admin/publicmovies/state_department_file_649/state_department_file_649.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/df8bed21f1400c34aad6bc56278b504a.png?1797479399" group-title="Movie",Queen of the Amazons
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Queen%20of%20the%20Amazons
@@ -268,14 +207,6 @@ https://gia.tv/data/movies/admin/publicmovies/QueenoftheAmazons/QueenoftheAmazon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Swamp%20Women
 https://gia.tv/data/movies/admin/publicmovies/RC_SwampWomen/RC_SwampWomen.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/c467530c55f9edd4e175d1394884025f.png?1797479400" group-title="Movie",The Incredible Petrified World
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=The%20Incredible%20Petrified%20World
-https://gia.tv/data/movies/admin/publicmovies/TheIncrediblePetrifiedWorld/TheIncrediblePetrifiedWorld.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/616a6ef9cd667f71f747f0d8770311ff.png?1797479400" group-title="Movie",Thundering Thompson
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Thundering%20Thompson
-https://gia.tv/data/movies/admin/publicmovies/ThunderingThompson/ThunderingThompson.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/8ca47dd859db3758ca79ad01aa9123cb.png?1797479400" group-title="Movie",Voyage to the Planet of Prehistoric Women
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Voyage%20to%20the%20Planet%20of%20Prehistoric%20Women
@@ -288,10 +219,6 @@ https://gia.tv/data/movies/admin/publicmovies/VoyagetothePrehistoricPlanet/Voyag
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=White%20Pongo
 https://gia.tv/data/movies/admin/publicmovies/WhitePongo/WhitePongo.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/afb369061c42364b776e72c281db2a77.png?1797479401" group-title="Movie",Won in the Clouds
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Won%20in%20the%20Clouds
-https://gia.tv/data/movies/admin/publicmovies/WonInTheClouds/WonInTheClouds.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/5204d88cef3102466575f867c1154e03.png?1797479402" group-title="Movie",Klondike
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Klondike
