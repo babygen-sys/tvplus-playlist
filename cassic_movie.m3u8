@@ -1,4 +1,308 @@
 #EXTM3U
+
+# ==========================================================================================================================================
+
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0049.jpg" group-title="Movie",สิงห์เดี่ยวดงนักเลง
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B8%94%E0%B8%87%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%A5%E0%B8%87.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0049.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0048.jpg" group-title="Movie",ดอกไม้ร่วง
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%87.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0048.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0047.jpg" group-title="Movie",ชายชาติเสือ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%8A%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0047.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0046.jpg" group-title="Movie",วังน้ำค้าง
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%87.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0046.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0045.jpg" group-title="Movie",วังผาเดือด
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B8%9C%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0045.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0044.jpg" group-title="Movie",ดิฉันไม่ใช่โสเภณี
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%94%E0%B8%B4%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%83%E0%B8%8A%E0%B9%88%E0%B9%82%E0%B8%AA%E0%B9%80%E0%B8%A0%E0%B8%93%E0%B8%B5.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0044.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0043.jpg" group-title="Movie",รักที่ต้องรอ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%AD.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0043.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0042.jpg" group-title="Movie",รักที่ถูกลืม
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%96%E0%B8%B9%E0%B8%81%E0%B8%A5%E0%B8%B7%E0%B8%A1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0042.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0041.jpg" group-title="Movie",สวยแต่ซน
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AA%E0%B8%A7%E0%B8%A2%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%8B%E0%B8%99.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0041.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0040.jpg" group-title="Movie",ถ้าจะจีบก็ได้เลย
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%96%E0%B9%89%E0%B8%B2%E0%B8%88%E0%B8%B0%E0%B8%88%E0%B8%B5%E0%B8%9A%E0%B8%81%E0%B9%87%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%80%E0%B8%A5%E0%B8%A2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0040.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0039.jpg" group-title="Movie",สารวัตรเถื่อน
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%A3%E0%B9%80%E0%B8%96%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0039.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0038.jpg" group-title="Movie",รักนี้เราจอง
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%99%E0%B8%B5%E0%B9%89%E0%B9%80%E0%B8%A3%E0%B8%B2%E0%B8%88%E0%B8%AD%E0%B8%87.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0038.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0037.jpg" group-title="Movie",ไม่มีพรุ่งนี้อีกแล้ว
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%9E%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%B5%E0%B9%89%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0037.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0036.jpg" group-title="Movie",เพลงสุดท้าย
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0036.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0035.jpg" group-title="Movie",เหยื่อทรชน
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%80%E0%B8%AB%E0%B8%A2%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%97%E0%B8%A3%E0%B8%8A%E0%B8%99.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0035.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0034.jpg" group-title="Movie",ดวงนักเลง
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%94%E0%B8%A7%E0%B8%87%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%A5%E0%B8%87.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0034.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0033.jpg" group-title="Movie",5 คม
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/5_%E0%B8%84%E0%B8%A1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0033.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0032.jpg" group-title="Movie",รักข้ามรุ่น
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0032.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0031.jpg" group-title="Movie",เสือเผ่น
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%9C%E0%B9%88%E0%B8%99.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0031.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0030.jpg" group-title="Movie",123 ด่วนมหาภัย
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/123_%E0%B8%94%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A0%E0%B8%B1%E0%B8%A2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0030.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0029.jpg" group-title="Movie",คู่ทรหด
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%97%E0%B8%A3%E0%B8%AB%E0%B8%94.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0029.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0028.jpg" group-title="Movie",รักครั้งสุดท้าย
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0028.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0027.jpg" group-title="Movie",ตามรักตามฆ่า
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B8%86%E0%B9%88%E0%B8%B2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0027.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0026.jpg" group-title="Movie",สองโหลยี่สิบห้า
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A5%E0%B8%A2%E0%B8%B5%E0%B9%88%E0%B8%AA%E0%B8%B4%E0%B8%9A%E0%B8%AB%E0%B9%89%E0%B8%B2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0026.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0025.jpg" group-title="Movie",ถามหาความรัก
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B1%E0%B8%81.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0025.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0024.jpg" group-title="Movie",พิษพยาบาท
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%9E%E0%B8%B4%E0%B8%A9%E0%B8%9E%E0%B8%A2%E0%B8%B2%E0%B8%9A%E0%B8%B2%E0%B8%97.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0024.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0023.jpg" group-title="Movie",เราสอง
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/W0023.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0023.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0022.jpg" group-title="Movie",แม่นาค 30
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/W0022.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0022.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0021.jpg" group-title="Movie",พยัคฆ์ร้าย 6 แผ่นดิน
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%9E%E0%B8%A2%E0%B8%B1%E0%B8%84%E0%B8%86%E0%B9%8C%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A2_6_%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0021.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0020.jpg" group-title="Movie",ลูกหลง
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%87.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0020.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0019.jpg" group-title="Movie",แม่ค้าขายผัก
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%B2%E0%B8%A2%E0%B8%9C%E0%B8%B1%E0%B8%81.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0019.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0018.jpg" group-title="Movie",อย่าดีกว่า
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%94%E0%B8%B5%E0%B8%81%E0%B8%A7%E0%B9%88%E0%B8%B2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0018.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0017.jpg" group-title="Movie",สัตว์มนุษย์
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A7%E0%B9%8C%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0017.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0016.jpg" group-title="Movie",ปฏิบัติการสุดเหือดเฉพาะกิจ เสือดำ (2539)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%80%E0%B8%AB%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B9%80%E0%B8%89%E0%B8%9E%E0%B8%B2%E0%B8%B0%E0%B8%81%E0%B8%B4%E0%B8%88_%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%B3_2539.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0016.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0015.jpg" group-title="Movie",พ่อปลาไหล แม่พังพอน
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%9E%E0%B9%88%E0%B8%AD%E0%B8%9B%E0%B8%A5%E0%B8%B2%E0%B9%84%E0%B8%AB%E0%B8%A5_%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%9E%E0%B8%B1%E0%B8%87%E0%B8%9E%E0%B8%AD%E0%B8%99.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0015.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0014.jpg" group-title="Movie",ไอ้หนุ่มรถไถ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%84%E0%B8%AD%E0%B9%89%E0%B8%AB%E0%B8%99%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A3%E0%B8%96%E0%B9%84%E0%B8%96.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0014.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0013.jpg" group-title="Movie",หล่อลากดิน
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AB%E0%B8%A5%E0%B9%88%E0%B8%AD%E0%B8%A5%E0%B8%B2%E0%B8%81%E0%B8%94%E0%B8%B4%E0%B8%99.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0013.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0012.jpg" group-title="Movie",สองขวัญขยันหาเมีย
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%A7%E0%B8%B1%E0%B8%8D%E0%B8%82%E0%B8%A2%E0%B8%B1%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B9%80%E0%B8%A1%E0%B8%B5%E0%B8%A2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0012.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0011.jpg" group-title="Movie",ประกาศิตหัวใจ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%B4%E0%B8%95%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0011.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0010.jpg" group-title="Movie",โปลิศจับขโมย
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%82%E0%B8%9B%E0%B8%A5%E0%B8%B4%E0%B8%A8%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B9%82%E0%B8%A1%E0%B8%A2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0010.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0009.jpg" group-title="Movie",เก็บรัก
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%9A%E0%B8%A3%E0%B8%B1%E0%B8%81.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0009.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0008.jpg" group-title="Movie",สามคนผัวเมีย
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%99%E0%B8%9C%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A1%E0%B8%B5%E0%B8%A2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0008.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0007.jpg" group-title="Movie",เมียสั่งไปรษณีย์
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%80%E0%B8%A1%E0%B8%B5%E0%B8%A2%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B9%84%E0%B8%9B%E0%B8%A3%E0%B8%A9%E0%B8%93%E0%B8%B5%E0%B8%A2%E0%B9%8C.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0007.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0006.jpg" group-title="Movie",รักซึมลึก
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%8B%E0%B8%B6%E0%B8%A1%E0%B8%A5%E0%B8%B6%E0%B8%81.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0006.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0005.jpg" group-title="Movie",วนาลี
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A7%E0%B8%99%E0%B8%B2%E0%B8%A5%E0%B8%B5.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0005.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0004.jpg" group-title="Movie",มังกรลายไทย
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B9%84%E0%B8%97%E0%B8%A2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0004.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0003.jpg" group-title="Movie",เธอกับเขาและรักของเรา
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0003.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0002.jpg" group-title="Movie",วัยร็อกเพลงร้อน
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A7%E0%B8%B1%E0%B8%A2%E0%B8%A3%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%87%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%99.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0002.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004W0001.jpg" group-title="Movie",ถ้าจะจีบ...ก็ได้เลย
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%96%E0%B9%89%E0%B8%B2%E0%B8%88%E0%B8%B0%E0%B8%88%E0%B8%B5%E0%B8%9A...%E0%B8%81%E0%B9%87%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%80%E0%B8%A5%E0%B8%A2.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004W0001.m3u8
+
+
+
+
+# =========================================================================================================
+
+
 #EXTINF:-1 tvg-logo="https://gia.tv/images/vod-g.png" group-title="Movie",Nazi Concentration and Prison Camps
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Documentary&v=Nazi%20Concentration%20and%20Prison%20Camps
