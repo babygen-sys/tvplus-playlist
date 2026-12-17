@@ -299,9 +299,29 @@ http://aplay.tv/playlist/media_th_004W0001.m3u8
 
 
 
-================================================================================= หนังจีนเิเวียเก่า / aplay.tv
+================================================================================= หนังจีนเก่า / aplay.tv
 
-#EXTM3U
+
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0015.jpg" group-title="Movie",Lady Detective Shadow EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Lady_Detective_Shadow_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0015.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004U0114.jpg" group-title="Movie",แพนด้าเด้งสู้ฟัด PANDA PLAN EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/PANDA_PLAN_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004U0114.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0009.jpg" group-title="Movie",The Unity of Heroes EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Unity_of_Heroes_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004X0009.m3u8
+
+
 #EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0015.jpg" group-title="Movie",Lady Detective Shadow EP.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Lady_Detective_Shadow_EP.1.html?media_language=th
@@ -517,6 +537,144 @@ http://streaming.aplay.tv:8081/_media2/trailer_004X0002.mp4/playlist.m3u8
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Kung_Fu_League_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0001.m3u8
+
+
+
+================================================================================= อินเดียเก่า / aplay.tv
+
+
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0031.jpg" group-title="Movie",โอมชาติโอม รักอมตะ Ep.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%82%E0%B8%AD%E0%B8%A1%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%82%E0%B8%AD%E0%B8%A1_%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B8%B0_Om_Shanti_Om_Ep.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004A0031.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0001.jpg" group-title="Movie",อยากบอกรักให้ก้องโลก Mujhe Kucch Kehna Hai EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%9A%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B8%81_Mujhe_Kucch_Kehna_Hai_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004C0001.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0013.jpg" group-title="Movie",อโศกมหาราช ASOKA EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AD%E0%B9%82%E0%B8%A8%E0%B8%81%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A_ASOKA_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/media_th_004A0013.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0025.jpg" group-title="Movie",เดฟดาสทาสหัวใจเหนือแผ่นดิน Devdas EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%80%E0%B8%94%E0%B8%9F%E0%B8%94%E0%B8%B2%E0%B8%AA%E0%B8%97%E0%B8%B2%E0%B8%AA%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99_Devdas_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004A0025.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0007.jpg" group-title="Movie",โชเล่ย์...ล้างไฟแค้น AAG  EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%82%E0%B8%8A%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%A2%E0%B9%8C...%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%9F%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99_AAG_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0007.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004D0012.jpg" group-title="Movie",ฝันเหนือฟ้าลิขิต GURU EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%9D%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95_GURU_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004D0012.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0021.jpg" group-title="Movie",หัวใจรักฝังแค้น CHAAHAT EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B1%E0%B8%87%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99_CHAAHAT_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004A0021.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0030.jpg" group-title="Movie",เลือดโจร HATHYAR EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B9%82%E0%B8%88%E0%B8%A3_HATHYAR_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0030.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0052.jpg" group-title="Movie",แผลรักลึกสุดใจ BARSAAT EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%81%E0%B8%9C%E0%B8%A5%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A5%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88_BARSAAT_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004C0052.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0025.jpg" group-title="Movie",บาปรักกระชากหัวใจ SINS  EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%9A%E0%B8%B2%E0%B8%9B%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%81%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88_SINS_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004C0025.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0111.jpg" group-title="Movie",ไฟล้างไฟ EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%9F_KOYLA_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004A0111.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0037.jpg" group-title="Movie",เผลอใจรัก DULHA MIL GAYA EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%80%E0%B8%9C%E0%B8%A5%E0%B8%AD%E0%B9%83%E0%B8%88%E0%B8%A3%E0%B8%B1%E0%B8%81_DULHA_MIL_GAYA_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://streaming.aplay.tv:8081/_media2/media_th_004A0037.mp4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004D0004.jpg" group-title="Movie",บาปปรารถนา PAAP EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%9A%E0%B8%B2%E0%B8%9B%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B8%99%E0%B8%B2_PAAP_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004D0004.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0039.jpg" group-title="Movie",โคตรเขี้ยวอำมหิต KAAL EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%A7%E0%B8%AD%E0%B8%B3%E0%B8%A1%E0%B8%AB%E0%B8%B4%E0%B8%95_KAAL_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0039.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0069.jpg" group-title="Movie",ดุรกา นางฟ้าในดวงใจ HUMKO TUMSE PYAAR HAI EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%94%E0%B8%B8%E0%B8%A3%E0%B8%81%E0%B8%B2_%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B9%83%E0%B8%99%E0%B8%94%E0%B8%A7%E0%B8%87%E0%B9%83%E0%B8%88_HUMKO_TUMSE_PYAAR_HAI_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004C0069.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0038.jpg" group-title="Movie",ดอน นักฆ่าหน้าหยกDON
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%94%E0%B8%AD%E0%B8%99_%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%AB%E0%B8%A2%E0%B8%81_DON_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004A0038.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0077.jpg" group-title="Movie",ดัส วันวินาศกรรมโลก DUS EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%94%E0%B8%B1%E0%B8%AA_%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%99%E0%B8%B2%E0%B8%A8%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%82%E0%B8%A5%E0%B8%81_DUS_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0077.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0037.jpg" group-title="Movie",กามาสุตรา ต้นกำเนิดตำนานรัก KAMASUTRA 3D EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%81%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%95%E0%B8%A3%E0%B8%B2_%E0%B8%95%E0%B9%89%E0%B8%99%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%81_KAMASUTRA_3D_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004C0037.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0050.jpg" group-title="Movie",ยอดคนหัวใจเพชร One 2 Ka 4 EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%84%E0%B8%99%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3_One_2_Ka_4_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004B0050.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0086.jpg" group-title="Movie",ปาฎิหาริย์วิญญาณรักเหนือโลก PAHELI EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%9B%E0%B8%B2%E0%B8%8E%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B9%8C%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%E0%B9%82%E0%B8%A5%E0%B8%81_PAHELI_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004C0086.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004F0029.jpg" group-title="Movie",อภินิหารเจ้าแม่เทวี DEVI MAA EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%99%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%97%E0%B8%A7%E0%B8%B5_DEVI_MAA_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004F0029.m3u8
+
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0006.jpg" group-title="Movie",ช้างเพื่อนแก้ว Haathi mere Saathi EP.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_Haathi_mere_Saathi_EP.1.html?media_language=th
+#EXTVLCOPT:http-origin=http://aplay.tv
+http://aplay.tv/playlist/media_th_004A0006.m3u8
 
 
 
