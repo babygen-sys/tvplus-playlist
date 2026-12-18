@@ -1,5 +1,244 @@
 #EXTM3U
 
+
+# =================================================================================    หนังฝรั่งเก่า / gia.tv  
+
+
+
+#EXTINF:-1 tvg-logo="https://gia.tv/images/vod-g.png" group-title="Movie",Nazi Concentration and Prison Camps
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Documentary&v=Nazi%20Concentration%20and%20Prison%20Camps
+https://gia.tv/data/movies/admin/publicmovies/nazi_concentration_camps/nazi_concentration_camps.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/86f629525b00eed69c86641b4115eeb3.png?1797478230" group-title="Movie",The Iron Mask
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Iron%20Mask
+https://gia.tv/data/movies/admin/publicmovies/iron_mask/iron_mask.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/669368b4c06976f834260e2c474c59e8.png?1797478231" group-title="Movie",Isle of Destiny
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Isle%20of%20Destiny
+https://gia.tv/data/movies/admin/publicmovies/isle_of_destiny/isle_of_destiny.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTMyNTY0NTY3Ml5BMl5BanBnXkFtZTcwODcwNzgyMQ@@._V1_SX300.jpg" group-title="Movie",The Last Alarm
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Last%20Alarm
+https://gia.tv/data/movies/admin/publicmovies/last_alarm/last_alarm.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/18d8e964e861dfa355bf736effb46e76.png?1797478232" group-title="Movie",Laughing at Life
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Laughing%20at%20Life
+https://gia.tv/data/movies/admin/publicmovies/laughing_at_life/laughing_at_life.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/cf536f4febcfb9fca8a91b2f0af633b2.png?1797478232" group-title="Movie",Lawless Land
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Lawless%20Land
+https://gia.tv/data/movies/admin/publicmovies/lawless_land/lawless_land.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTYwODg0OTgzN15BMl5BanBnXkFtZTYwMTAwMjg5._V1_SX300.jpg" group-title="Movie",Lost in the Stratosphere
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Lost%20in%20the%20Stratosphere
+https://gia.tv/data/movies/admin/publicmovies/lost_in_the_stratosphere/lost_in_the_stratosphere.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/245d9af6ee56fa9633fcd010f8a74051.png?1797478233" group-title="Movie",The Lost World
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Lost%20World
+https://gia.tv/data/movies/admin/publicmovies/lost_world/lost_world.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/329e2e9f4e8968f7c3c8597e25d4ee60.png?1797478233" group-title="Movie",The New Adventures of Tarzan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20New%20Adventures%20of%20Tarzan
+https://gia.tv/data/movies/admin/publicmovies/new_adventures_of_tarzan/new_adventures_of_tarzan.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQ4MzEyMjEyNF5BMl5BanBnXkFtZTcwMDk3MjE5Mw@@._V1_SX300.jpg" group-title="Movie",Paradise Express
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Paradise%20Express
+https://gia.tv/data/movies/admin/publicmovies/paradise_express/paradise_express.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/51b49666cec4806722a90c7cc4a1449d.png?1797478234" group-title="Movie",The Pay Off
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Pay%20Off
+https://gia.tv/data/movies/admin/publicmovies/payoff/payoff.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/f4bd885663daf0dbf993b19198b3e954.png?1797478234" group-title="Movie",Roaring Roads
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Roaring%20Roads
+https://gia.tv/data/movies/admin/publicmovies/roaring_roads/roaring_roads.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/bdd1496c070d608eeacb0dff5a433cec.png?1797478234" group-title="Movie",Sensation Hunters
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Sensation%20Hunters
+https://gia.tv/data/movies/admin/publicmovies/sensation_hunters/sensation_hunters.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/16f71edf7b86f4e87ceb844a41048796.png?1797478235" group-title="Movie",Shadows of the Orient
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Shadows%20of%20the%20Orient
+https://gia.tv/data/movies/admin/publicmovies/shadows_of_the_orient/shadows_of_the_orient.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/33c31422d6a05e4162568e3692987517.png?1797478235" group-title="Movie",The Singing Cowgirl
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Singing%20Cowgirl
+https://gia.tv/data/movies/admin/publicmovies/singing_cowgirl/singing_cowgirl.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/45de96cd10a63701499ffd0a52cbdadb.jpg?1797478235" group-title="Movie",Sky Patrol
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Sky%20Patrol
+https://gia.tv/data/movies/admin/publicmovies/sky_patrol/sky_patrol.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/6a448ca89f6f772d824ba9864530a67e.png?1797478236" group-title="Movie",Songs and Saddles
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Songs%20and%20Saddles
+https://gia.tv/data/movies/admin/publicmovies/songs_and_saddles/songs_and_saddles.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTg2MjUyMjYyOV5BMl5BanBnXkFtZTgwNjM0NDAwMjE@._V1_SX300.jpg" group-title="Movie",Steamboat Bill  Jr.
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Steamboat%20Bill,%20Jr.
+https://gia.tv/data/movies/admin/publicmovies/Steamboat_Bill_Jr/Steamboat_Bill_Jr.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/3d33571165a8d9d8c129ba74653301cb.png?1797478237" group-title="Movie",Tarzan and the Green Goddess
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Tarzan%20and%20the%20Green%20Goddess
+https://gia.tv/data/movies/admin/publicmovies/tarzan_and_the_green_goddess/tarzan_and_the_green_goddess.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/3321c5852721aee4c341cb6662cafddf.png?1797478237" group-title="Movie",Telephone Operator
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Telephone%20Operator
+https://gia.tv/data/movies/admin/publicmovies/telephone_operator/telephone_operator.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/1f6cd567c6e9c29e17a20424c384d8e0.png?1797478237" group-title="Movie",The Miracle Kid
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Miracle%20Kid
+https://gia.tv/data/movies/admin/publicmovies/the_miracle_kid/the_miracle_kid.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjM0NzIyOTEzOF5BMl5BanBnXkFtZTgwMDk0MjgwMzE@._V1_SX300.jpg" group-title="Movie",They Never Come Back
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=They%20Never%20Come%20Back
+https://gia.tv/data/movies/admin/publicmovies/they_never_come_back/they_never_come_back.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/7b77a3331dfb45ec640d8cb5d0d4b918.png?1797478238" group-title="Movie",Tough to Handle
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Tough%20to%20Handle
+https://gia.tv/data/movies/admin/publicmovies/tough_to_handle/tough_to_handle.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/9d732c7091d05e2c5ead9e328ea2dbb8.png?1797478238" group-title="Movie",Undercover Agent
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Undercover%20Agent
+https://gia.tv/data/movies/admin/publicmovies/undercover_agent/undercover_agent.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/31815b7b35008ea4d2db6740480c2ce5.png?1797478239" group-title="Movie",Water Rustlers
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Water%20Rustlers
+https://gia.tv/data/movies/admin/publicmovies/water_rustlers/water_rustlers.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYmRjNWMxOWQtOGY2Yi00NjQ2LWFiZWQtYTRiNjUyZDRhOTYzL2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyNTEwNDcxNDc@._V1_SX300.jpg" group-title="Movie",West of the Divide
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=West%20of%20the%20Divide
+https://gia.tv/data/movies/admin/publicmovies/west_of_the_divide/west_of_the_divide.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/82466a84dd17526dff7dbdfcdf817b7c.png?1797478239" group-title="Movie",Women in the Night
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Women%20in%20the%20Night
+https://gia.tv/data/movies/admin/publicmovies/women_in_the_night/women_in_the_night.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNDQ5MTM0ZmYtOTQ3Ni00ZTIwLTk3MjAtZDRmODU1NDJiMDFjXkEyXkFqcGdeQXVyMDMxMjQwMw@@._V1_SX300.jpg" group-title="Movie",The Wrong Road
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Wrong%20Road
+https://gia.tv/data/movies/admin/publicmovies/wrong_road/wrong_road.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZTBiZmMzYWUtMzc3OC00ZmM2LWFiZmYtODIzMGZiOWIyZmQ0XkEyXkFqcGc@._V1_SX300.jpg" group-title="Movie",State Department: File 649
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=State%20Department:%20File%20649
+https://gia.tv/data/movies/admin/publicmovies/state_department_file_649/state_department_file_649.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/54948c6013fc5b2cbb2755ec7201e79b.png?1797478240" group-title="Movie",Two Weeks to Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Two%20Weeks%20to%20Live
+https://gia.tv/data/movies/admin/publicmovies/2_weeks_to_live/2_weeks_to_live.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/c467530c55f9edd4e175d1394884025f.png?1797478241" group-title="Movie",The Incredible Petrified World
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Incredible%20Petrified%20World
+https://gia.tv/data/movies/admin/publicmovies/TheIncrediblePetrifiedWorld/TheIncrediblePetrifiedWorld.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/616a6ef9cd667f71f747f0d8770311ff.png?1797478241" group-title="Movie",Thundering Thompson
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Thundering%20Thompson
+https://gia.tv/data/movies/admin/publicmovies/ThunderingThompson/ThunderingThompson.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/afb369061c42364b776e72c281db2a77.png?1797478242" group-title="Movie",Won in the Clouds
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Won%20in%20the%20Clouds
+https://gia.tv/data/movies/admin/publicmovies/WonInTheClouds/WonInTheClouds.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/367488458382e5ef39eeb3a97e689b5c.png?1797478242" group-title="Movie",Kentucky Blue Streak
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Kentucky%20Blue%20Streak
+https://gia.tv/data/movies/admin/publicmovies/kentucky_blue_streak1935/kentucky_blue_streak1935.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/6e9f54f883b99f3c6b389cd251056a6d.png?1797478243" group-title="Movie",X Marks the Spot
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=X%20Marks%20the%20Spot
+https://gia.tv/data/movies/admin/publicmovies/x_marks_the_spot/x_marks_the_spot.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/images/vod-g.png" group-title="Movie",Roar of the Press
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Crime&v=Roar%20of%20the%20Press
+https://gia.tv/data/movies/admin/publicmovies/roar_of_the_press/roar_of_the_press.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/1a1b2e6134abfd351f18b2acadbf777a.png?1797479389" group-title="Movie",Jungle Man-Eaters
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Jungle%20Man-Eaters
+https://gia.tv/data/movies/admin/publicmovies/jungle_man/jungle_man.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQyMjg2NTkzNV5BMl5BanBnXkFtZTgwODMwMDkwMzE@._V1_SX300.jpg" group-title="Movie",Mr. Reckless
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Mr.%20Reckless
+https://gia.tv/data/movies/admin/publicmovies/mr_reckless/mr_reckless.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/fd9f19fd35b083eb763374a99a8c2d5d.jpg?1797479391" group-title="Movie",Murder on the High Seas
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Murder%20on%20the%20High%20Seas
+https://gia.tv/data/movies/admin/publicmovies/murder_on_the_high_seas/murder_on_the_high_seas.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/e963fe11b6c83c0a5fb537419fe3b5d3.png?1797479392" group-title="Movie",Paradise Isle
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Paradise%20Isle
+https://gia.tv/data/movies/admin/publicmovies/paradise_isle/paradise_isle.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTkxNTU5OTM0MF5BMl5BanBnXkFtZTgwNDIyODM1MjE@._V1_SX300.jpg" group-title="Movie",Power Dive
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Power%20Dive
+https://gia.tv/data/movies/admin/publicmovies/power_dive/power_dive.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/7b591ddf389eba9fbb5d1fc5870c00d4.png?1797479394" group-title="Movie",Romance on the Run
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Romance%20on%20the%20Run
+https://gia.tv/data/movies/admin/publicmovies/romance_on_the_run/romance_on_the_run.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDllYzM0YjktYWNjOC00MjZjLWE2Y2EtOGRkMTY1N2I3MjUxXkEyXkFqcGdeQXVyMTQ2MjQyNDc@._V1_SX300.jpg" group-title="Movie",Santa Claus Conquers the Martians
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Santa%20Claus%20Conquers%20the%20Martians
+https://gia.tv/data/movies/admin/publicmovies/santa_claus_conquers_the_martians/santa_claus_conquers_the_martians.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/0229437efe3e78f1fbb197d335941948.png?1797479394" group-title="Movie",Secret Valley
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Secret%20Valley
+https://gia.tv/data/movies/admin/publicmovies/secret_valley/secret_valley.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjIyMzk1MzM2MV5BMl5BanBnXkFtZTgwMzc4NzYxNzE@._V1_SX300.jpg" group-title="Movie",Seven Were Saved
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Seven%20Were%20Saved
+https://gia.tv/data/movies/admin/publicmovies/seven_were_saved/seven_were_saved.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/ba12708e84eba4358444a58b3610664d.png?1797479395" group-title="Movie",She Gods of Shark Reef
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=She%20Gods%20of%20Shark%20Reef
+https://gia.tv/data/movies/admin/publicmovies/she_gods_of_shark_reef/she_gods_of_shark_reef.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzA5MWEwNzctMWYwOC00YTViLWFjYzMtM2MyNmY5NzNmNjRhXkEyXkFqcGdeQXVyMzUwMTgwMw@@._V1_SX300.jpg" group-title="Movie",Sherlock Holmes and the Secret Weapon
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Sherlock%20Holmes%20and%20the%20Secret%20Weapon
+https://gia.tv/data/movies/admin/publicmovies/sherlock_holmes_and_the_secret_weapon/sherlock_holmes_and_the_secret_weapon.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/d764bc7315275caa19cb5d2bf8051d5e.png?1797479396" group-title="Movie",Slander House
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Slander%20House
+https://gia.tv/data/movies/admin/publicmovies/slander_house/slander_house.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/378442604c04873e1b17ea35ad2968dc.png?1797479397" group-title="Movie",Million Dollar Kid
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Million%20Dollar%20Kid
+https://gia.tv/data/movies/admin/publicmovies/the_million_dollar_kid/the_million_dollar_kid.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/ddebdc751c4702ed5bc6115aeeb27fa4.png?1797479398" group-title="Movie",Windjammer
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Windjammer
+https://gia.tv/data/movies/admin/publicmovies/windjammer/windjammer.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/df8bed21f1400c34aad6bc56278b504a.png?1797479399" group-title="Movie",Queen of the Amazons
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Queen%20of%20the%20Amazons
+https://gia.tv/data/movies/admin/publicmovies/QueenoftheAmazons/QueenoftheAmazons.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/ab6ca484b024178f40e0e3d9ad97daf7.png?1797479399" group-title="Movie",Swamp Women
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Swamp%20Women
+https://gia.tv/data/movies/admin/publicmovies/RC_SwampWomen/RC_SwampWomen.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/8ca47dd859db3758ca79ad01aa9123cb.png?1797479400" group-title="Movie",Voyage to the Planet of Prehistoric Women
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Voyage%20to%20the%20Planet%20of%20Prehistoric%20Women
+https://gia.tv/data/movies/admin/publicmovies/VoyagetothePlanetofPrehistoricWomen/VoyagetothePlanetofPrehistoricWomen.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/fe714a7d34927b26cd10c6b0d734c617.png?1797479401" group-title="Movie",Voyage to the Prehistoric Planet
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Voyage%20to%20the%20Prehistoric%20Planet
+https://gia.tv/data/movies/admin/publicmovies/VoyagetothePrehistoricPlanet/VoyagetothePrehistoricPlanet.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/fa08f1f697a8dc2fa141e6a94e8b35b9.png?1797479401" group-title="Movie",White Pongo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=White%20Pongo
+https://gia.tv/data/movies/admin/publicmovies/WhitePongo/WhitePongo.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/5204d88cef3102466575f867c1154e03.png?1797479402" group-title="Movie",Klondike
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Klondike
+https://gia.tv/data/movies/admin/publicmovies/klondike_1932/klondike_1932.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/05cd445e93f892b21b44039e0c6bd875.png?1797479402" group-title="Movie",Machine Gun Mama
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Machine%20Gun%20Mama
+https://gia.tv/data/movies/admin/publicmovies/machine_gun_mama_1944/machine_gun_mama_1944.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/59ba111504e6d0a0d65de158ca968d85.png?1797479403" group-title="Movie",The Mark of Zorro
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=The%20Mark%20of%20Zorro
+https://gia.tv/data/movies/admin/publicmovies/markofzorro/markofzorro.m3u8
+
+
 # ================================================================================= หนังไทยเก่า / aplay.tv
 
 
@@ -303,345 +542,235 @@ http://aplay.tv/playlist/media_th_004W0001.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0015.jpg" group-title="Movie",Lady Detective Shadow EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0015.jpg" group-title="Movie",Lady Detective Shadow
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Lady_Detective_Shadow_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0015.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004U0114.jpg" group-title="Movie",แพนด้าเด้งสู้ฟัด PANDA PLAN EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004U0114.jpg" group-title="Movie",แพนด้าเด้งสู้ฟัด PANDA PLAN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/PANDA_PLAN_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004U0114.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0009.jpg" group-title="Movie",The Unity of Heroes EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0009.jpg" group-title="Movie",The Unity of Heroes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Unity_of_Heroes_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0009.m3u8
 
-
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004U0130.jpg" group-title="Movie",มฤตยูงาบ THE BAYOU EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004U0130.jpg" group-title="Movie",มฤตยูงาบ THE BAYOU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/THE_BAYOU_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004U0130.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0005.jpg" group-title="Movie",Vampire Cleanup Department EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0005.jpg" group-title="Movie",Vampire Cleanup Department
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Vampire_Cleanup_Department_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0005.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0001.jpg" group-title="Movie",Kung Fu League EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0001.jpg" group-title="Movie",Kung Fu League
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Kung_Fu_League_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0001.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0187.jpg" group-title="Movie",Two Thumbs Up EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0187.jpg" group-title="Movie",Two Thumbs Up
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Two_Thumbs_Up_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0187.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0185.jpg" group-title="Movie",As the Light Goes Out EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0185.jpg" group-title="Movie",As the Light Goes Out
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/As_the_Light_Goes_Out_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0185.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0163.jpg" group-title="Movie",Chronicles of the Ghostly Tribe EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0163.jpg" group-title="Movie",Chronicles of the Ghostly Tribe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Chronicles_of_the_Ghostly_Tribe_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0163.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0201.jpg" group-title="Movie",Dee Renjies Burning Sky Extraordinary Fire EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0201.jpg" group-title="Movie",Dee Renjies Burning Sky Extraordinary Fire
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Dee_Renjies_Burning_Sky_Extraordinary_Fire_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0201.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0205.jpg" group-title="Movie",Tracing Shadow EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0205.jpg" group-title="Movie",Tracing Shadow
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Tracing_Shadow_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0205.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0003.jpg" group-title="Movie",Scars of Nanking EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0003.jpg" group-title="Movie",Scars of Nanking
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Scars_of_Nanking_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0003.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0193.jpg" group-title="Movie",7 ASSASSINS EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0193.jpg" group-title="Movie",7 ASSASSINS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/7_ASSASSINS_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0193.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0199.jpg" group-title="Movie",Taoist Priest EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0199.jpg" group-title="Movie",Taoist Priest
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Taoist_Priest_2021_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0199.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0209.jpg" group-title="Movie",Zhong Kui Exorcism EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0209.jpg" group-title="Movie",Zhong Kui Exorcism
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Zhong_Kui_Exorcism_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0209.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0155.jpg" group-title="Movie",MULAN EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0155.jpg" group-title="Movie",MULAN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/MULAN_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0155.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0157.jpg" group-title="Movie",VANISHED MURDERER EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0157.jpg" group-title="Movie",VANISHED MURDERER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/VANISHED_MURDERER_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0157.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0197.jpg" group-title="Movie",The lost bladesman EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0197.jpg" group-title="Movie",The lost bladesman
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_lost_bladesman_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0197.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0191.jpg" group-title="Movie",Caught in time EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0191.jpg" group-title="Movie",Caught in time
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Caught_in_time_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0191.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0189.jpg" group-title="Movie",The GREAT MAGICIAN EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0189.jpg" group-title="Movie",The GREAT MAGICIAN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_GREAT_MAGICIAN_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0189.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0207.jpg" group-title="Movie",The Mask of Shura of Fire Cloud EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0207.jpg" group-title="Movie",The Mask of Shura of Fire Cloud
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Final_Blade_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0207.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0015.jpg" group-title="Movie",Lady Detective Shadow EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0015.jpg" group-title="Movie",Lady Detective Shadow
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Lady_Detective_Shadow_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0015.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0036.jpg" group-title="Movie",กระบี่คู่กู้บัลลังก์ The Emperor Sword EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Emperor_Sword_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0036.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0035.jpg" group-title="Movie",กระบี่คู่กู้บัลลังก์ The Emperor Sword EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0035.jpg" group-title="Movie",กระบี่คู่กู้บัลลังก์ The Emperor Sword
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Emperor_Sword_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0035.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0034.jpg" group-title="Movie",ตี๋เหรินเจี๋ย ไขคดีลับที่ฉางอัน Detective Dee: Murder in Chang An EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Detective_Dee_Murder_in_Chang_An_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0034.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0033.jpg" group-title="Movie",ตี๋เหรินเจี๋ย ไขคดีลับที่ฉางอัน Detective Dee: Murder in Chang An EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0033.jpg" group-title="Movie",ตี๋เหรินเจี๋ย ไขคดีลับที่ฉางอัน Detective Dee: Murder in Chang An
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Detective_Dee_Murder_in_Chang_An_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0033.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0032.jpg" group-title="Movie",ตี๋เหรินเจี๋ย ทลายอาณาจักรหนู Detective Dee Rats Invasion EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Detective_Dee_Rats_Invasion_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0032.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0031.jpg" group-title="Movie",ตี๋เหรินเจี๋ย ทลายอาณาจักรหนู Detective Dee Rats Invasion EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0031.jpg" group-title="Movie",ตี๋เหรินเจี๋ย ทลายอาณาจักรหนู Detective Dee Rats Invasion
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Detective_Dee_Rats_Invasion_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0031.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0030.jpg" group-title="Movie",โหลวหลาน ตำนานเมืองผีดิบ The Legend of Loulan Ghost Army EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Legend_of_Loulan_Ghost_Army_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0030.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0029.jpg" group-title="Movie",โหลวหลาน ตำนานเมืองผีดิบ The Legend of Loulan Ghost Army EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0029.jpg" group-title="Movie",โหลวหลาน ตำนานเมืองผีดิบ The Legend of Loulan Ghost Army
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Legend_of_Loulan_Ghost_Army_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0029.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0028.jpg" group-title="Movie",ล่าคําสาป เขาวงกต Mojin: Ghost Blows The Lamp of the Longling Temple EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Mojin_Ghost_Blows_The_Lamp_of_the_Longling_Temple_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0028.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0027.jpg" group-title="Movie",ล่าคําสาป เขาวงกต Mojin: Ghost Blows The Lamp of the Longling Temple EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0027.jpg" group-title="Movie",ล่าคําสาป เขาวงกต Mojin: Ghost Blows The Lamp of the Longling Temple
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Mojin_Ghost_Blows_The_Lamp_of_the_Longling_Temple_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0027.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0026.jpg" group-title="Movie",ตะลุยล่า แมงมุมสีทอง Golden Spider City EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Golden_Spider_City_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0026.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0025.jpg" group-title="Movie",ตะลุยล่า แมงมุมสีทอง Golden Spider City EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0025.jpg" group-title="Movie",ตะลุยล่า แมงมุมสีทอง Golden Spider City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Golden_Spider_City_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0025.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0024.jpg" group-title="Movie",วันคัท ซอมบี้งับๆๆๆ One Cut of The Dead EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/One_Cut_of_The_Dead_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0024.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0023.jpg" group-title="Movie",วันคัท ซอมบี้งับๆๆๆ One Cut of The Dead EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0023.jpg" group-title="Movie",วันคัท ซอมบี้งับๆๆๆ One Cut of The Dead
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/One_Cut_of_The_Dead_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0023.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0022.jpg" group-title="Movie",ยุทธจักรอสูรยักษ์สะท้านฟ้า Kung Fu Monster EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Kung_Fu_Monster_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0022.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0021.jpg" group-title="Movie",ยุทธจักรอสูรยักษ์สะท้านฟ้า Kung Fu Monster EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0021.jpg" group-title="Movie",ยุทธจักรอสูรยักษ์สะท้านฟ้า Kung Fu Monster
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Kung_Fu_Monster_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0021.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0020.jpg" group-title="Movie",Legend of the ancient swords EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%99%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%AB%E0%B8%A7%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%B4%E0%B8%A0%E0%B8%9E%E0%B8%AA%E0%B8%A2%E0%B8%9A%E0%B8%9F%E0%B9%89%E0%B8%B2_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0020.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0019.jpg" group-title="Movie",Legend of the ancient swords EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0019.jpg" group-title="Movie",Legend of the ancient swords
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Legend_of_the_ancient_swords_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0019.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0018.jpg" group-title="Movie",Dark soul EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Dark_soul_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0018.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0017.jpg" group-title="Movie",Dark soul EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0017.jpg" group-title="Movie",Dark soul
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Dark_soul_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0017.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0016.jpg" group-title="Movie",Lady Detective Shadow EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Lady_Detective_Shadow_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0016.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0014.jpg" group-title="Movie",MONSTER EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/MONSTER_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0014.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0013.jpg" group-title="Movie",MONSTER EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0013.jpg" group-title="Movie",MONSTER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/MONSTER_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0013.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0012.jpg" group-title="Movie",Genghis Khan EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Genghis_Khan_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0012.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0011.jpg" group-title="Movie",Genghis Khan EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0011.jpg" group-title="Movie",Genghis Khan
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Genghis_Khan_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0011.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0010.jpg" group-title="Movie",The Unity of Heroes EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Unity_of_Heroes_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0010.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0009.jpg" group-title="Movie",The Unity of Heroes EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0009.jpg" group-title="Movie",The Unity of Heroes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Unity_of_Heroes_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0009.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0008.jpg" group-title="Movie",The Bravest Escort Group EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Bravest_Escort_Group_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0008.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0007.jpg" group-title="Movie",The Bravest Escort Group EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0007.jpg" group-title="Movie",The Bravest Escort Group
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/The_Bravest_Escort_Group_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0007.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0006.jpg" group-title="Movie",Vampire Cleanup Department EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Vampire_Cleanup_Department_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0006.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0005.jpg" group-title="Movie",Vampire Cleanup Department EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0005.jpg" group-title="Movie",Vampire Cleanup Department
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Vampire_Cleanup_Department_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0005.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0004.jpg" group-title="Movie",Scars of Nanking EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Scars_of_Nanking_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0004.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0003.jpg" group-title="Movie",Scars of Nanking EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0003.jpg" group-title="Movie",Scars of Nanking
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Scars_of_Nanking_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004X0003.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0002.jpg" group-title="Movie",Kung Fu League EP.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Kung_Fu_League_EP.2.html?media_language=th
-#EXTVLCOPT:http-origin=http://aplay.tv
-http://streaming.aplay.tv:8081/_media2/trailer_004X0002.mp4/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0001.jpg" group-title="Movie",Kung Fu League EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004X0001.jpg" group-title="Movie",Kung Fu League
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/Kung_Fu_League_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
@@ -653,91 +782,91 @@ http://aplay.tv/playlist/media_th_004X0001.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0031.jpg" group-title="Movie",โอมชาติโอม รักอมตะ Ep.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0031.jpg" group-title="Movie",โอมชาติโอม รักอมตะ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%82%E0%B8%AD%E0%B8%A1%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%82%E0%B8%AD%E0%B8%A1_%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B8%B0_Om_Shanti_Om_Ep.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004A0031.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0001.jpg" group-title="Movie",อยากบอกรักให้ก้องโลก Mujhe Kucch Kehna Hai EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0001.jpg" group-title="Movie",อยากบอกรักให้ก้องโลก Mujhe Kucch Kehna Hai
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%9A%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%81%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B8%81_Mujhe_Kucch_Kehna_Hai_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004C0001.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0013.jpg" group-title="Movie",อโศกมหาราช ASOKA EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0013.jpg" group-title="Movie",อโศกมหาราช ASOKA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AD%E0%B9%82%E0%B8%A8%E0%B8%81%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A_ASOKA_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://streaming.aplay.tv:8081/_media2/media_th_004A0013.mp4/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0025.jpg" group-title="Movie",เดฟดาสทาสหัวใจเหนือแผ่นดิน Devdas EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0025.jpg" group-title="Movie",เดฟดาสทาสหัวใจเหนือแผ่นดิน Devdas
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%80%E0%B8%94%E0%B8%9F%E0%B8%94%E0%B8%B2%E0%B8%AA%E0%B8%97%E0%B8%B2%E0%B8%AA%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%E0%B9%81%E0%B8%9C%E0%B9%88%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%99_Devdas_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004A0025.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0007.jpg" group-title="Movie",โชเล่ย์...ล้างไฟแค้น AAG  EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0007.jpg" group-title="Movie",โชเล่ย์...ล้างไฟแค้น AAG 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%82%E0%B8%8A%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%A2%E0%B9%8C...%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%9F%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99_AAG_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0007.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004D0012.jpg" group-title="Movie",ฝันเหนือฟ้าลิขิต GURU EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004D0012.jpg" group-title="Movie",ฝันเหนือฟ้าลิขิต GURU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%9D%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95_GURU_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004D0012.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0021.jpg" group-title="Movie",หัวใจรักฝังแค้น CHAAHAT EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0021.jpg" group-title="Movie",หัวใจรักฝังแค้น CHAAHAT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B1%E0%B8%87%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99_CHAAHAT_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004A0021.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0030.jpg" group-title="Movie",เลือดโจร HATHYAR EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0030.jpg" group-title="Movie",เลือดโจร HATHYAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B9%82%E0%B8%88%E0%B8%A3_HATHYAR_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0030.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0052.jpg" group-title="Movie",แผลรักลึกสุดใจ BARSAAT EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0052.jpg" group-title="Movie",แผลรักลึกสุดใจ BARSAAT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%81%E0%B8%9C%E0%B8%A5%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A5%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88_BARSAAT_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004C0052.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0025.jpg" group-title="Movie",บาปรักกระชากหัวใจ SINS  EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0025.jpg" group-title="Movie",บาปรักกระชากหัวใจ SINS 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%9A%E0%B8%B2%E0%B8%9B%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%81%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88_SINS_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004C0025.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0111.jpg" group-title="Movie",ไฟล้างไฟ EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0111.jpg" group-title="Movie",ไฟล้างไฟ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%9F_KOYLA_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004A0111.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0037.jpg" group-title="Movie",เผลอใจรัก DULHA MIL GAYA EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0037.jpg" group-title="Movie",เผลอใจรัก DULHA MIL GAYA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%80%E0%B8%9C%E0%B8%A5%E0%B8%AD%E0%B9%83%E0%B8%88%E0%B8%A3%E0%B8%B1%E0%B8%81_DULHA_MIL_GAYA_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://streaming.aplay.tv:8081/_media2/media_th_004A0037.mp4/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004D0004.jpg" group-title="Movie",บาปปรารถนา PAAP EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004D0004.jpg" group-title="Movie",บาปปรารถนา PAAP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%9A%E0%B8%B2%E0%B8%9B%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B8%99%E0%B8%B2_PAAP_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004D0004.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0039.jpg" group-title="Movie",โคตรเขี้ยวอำมหิต KAAL EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0039.jpg" group-title="Movie",โคตรเขี้ยวอำมหิต KAAL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%A7%E0%B8%AD%E0%B8%B3%E0%B8%A1%E0%B8%AB%E0%B8%B4%E0%B8%95_KAAL_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0039.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0069.jpg" group-title="Movie",ดุรกา นางฟ้าในดวงใจ HUMKO TUMSE PYAAR HAI EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0069.jpg" group-title="Movie",ดุรกา นางฟ้าในดวงใจ HUMKO TUMSE PYAAR HAI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%94%E0%B8%B8%E0%B8%A3%E0%B8%81%E0%B8%B2_%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B9%83%E0%B8%99%E0%B8%94%E0%B8%A7%E0%B8%87%E0%B9%83%E0%B8%88_HUMKO_TUMSE_PYAAR_HAI_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
@@ -749,277 +878,39 @@ http://aplay.tv/playlist/media_th_004C0069.m3u8
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004A0038.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0077.jpg" group-title="Movie",ดัส วันวินาศกรรมโลก DUS EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0077.jpg" group-title="Movie",ดัส วันวินาศกรรมโลก DUS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%94%E0%B8%B1%E0%B8%AA_%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%99%E0%B8%B2%E0%B8%A8%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%82%E0%B8%A5%E0%B8%81_DUS_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0077.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0037.jpg" group-title="Movie",กามาสุตรา ต้นกำเนิดตำนานรัก KAMASUTRA 3D EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0037.jpg" group-title="Movie",กามาสุตรา ต้นกำเนิดตำนานรัก KAMASUTRA 3D
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%81%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%95%E0%B8%A3%E0%B8%B2_%E0%B8%95%E0%B9%89%E0%B8%99%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%81_KAMASUTRA_3D_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004C0037.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0050.jpg" group-title="Movie",ยอดคนหัวใจเพชร One 2 Ka 4 EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004B0050.jpg" group-title="Movie",ยอดคนหัวใจเพชร One 2 Ka 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%84%E0%B8%99%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3_One_2_Ka_4_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004B0050.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0086.jpg" group-title="Movie",ปาฎิหาริย์วิญญาณรักเหนือโลก PAHELI EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004C0086.jpg" group-title="Movie",ปาฎิหาริย์วิญญาณรักเหนือโลก PAHELI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%9B%E0%B8%B2%E0%B8%8E%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B9%8C%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%E0%B9%82%E0%B8%A5%E0%B8%81_PAHELI_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004C0086.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004F0029.jpg" group-title="Movie",อภินิหารเจ้าแม่เทวี DEVI MAA EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004F0029.jpg" group-title="Movie",อภินิหารเจ้าแม่เทวี DEVI MAA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%99%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%97%E0%B8%A7%E0%B8%B5_DEVI_MAA_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004F0029.m3u8
 
-#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0006.jpg" group-title="Movie",ช้างเพื่อนแก้ว Haathi mere Saathi EP.1
+#EXTINF:-1 tvg-logo="http://aplay.tv/uploads/content_media/image/media_cover_004A0006.jpg" group-title="Movie",ช้างเพื่อนแก้ว Haathi mere Saathi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://aplay.tv/content_video_detail/%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_Haathi_mere_Saathi_EP.1.html?media_language=th
 #EXTVLCOPT:http-origin=http://aplay.tv
 http://aplay.tv/playlist/media_th_004A0006.m3u8
 
-
-
-# =================================================================================    หนังฝรั่งเก่า / gia.tv  
-
-
-
-#EXTINF:-1 tvg-logo="https://gia.tv/images/vod-g.png" group-title="Movie",Nazi Concentration and Prison Camps
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Documentary&v=Nazi%20Concentration%20and%20Prison%20Camps
-https://gia.tv/data/movies/admin/publicmovies/nazi_concentration_camps/nazi_concentration_camps.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/86f629525b00eed69c86641b4115eeb3.png?1797478230" group-title="Movie",The Iron Mask
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Iron%20Mask
-https://gia.tv/data/movies/admin/publicmovies/iron_mask/iron_mask.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/669368b4c06976f834260e2c474c59e8.png?1797478231" group-title="Movie",Isle of Destiny
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Isle%20of%20Destiny
-https://gia.tv/data/movies/admin/publicmovies/isle_of_destiny/isle_of_destiny.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTMyNTY0NTY3Ml5BMl5BanBnXkFtZTcwODcwNzgyMQ@@._V1_SX300.jpg" group-title="Movie",The Last Alarm
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Last%20Alarm
-https://gia.tv/data/movies/admin/publicmovies/last_alarm/last_alarm.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/18d8e964e861dfa355bf736effb46e76.png?1797478232" group-title="Movie",Laughing at Life
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Laughing%20at%20Life
-https://gia.tv/data/movies/admin/publicmovies/laughing_at_life/laughing_at_life.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/cf536f4febcfb9fca8a91b2f0af633b2.png?1797478232" group-title="Movie",Lawless Land
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Lawless%20Land
-https://gia.tv/data/movies/admin/publicmovies/lawless_land/lawless_land.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTYwODg0OTgzN15BMl5BanBnXkFtZTYwMTAwMjg5._V1_SX300.jpg" group-title="Movie",Lost in the Stratosphere
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Lost%20in%20the%20Stratosphere
-https://gia.tv/data/movies/admin/publicmovies/lost_in_the_stratosphere/lost_in_the_stratosphere.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/245d9af6ee56fa9633fcd010f8a74051.png?1797478233" group-title="Movie",The Lost World
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Lost%20World
-https://gia.tv/data/movies/admin/publicmovies/lost_world/lost_world.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/329e2e9f4e8968f7c3c8597e25d4ee60.png?1797478233" group-title="Movie",The New Adventures of Tarzan
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20New%20Adventures%20of%20Tarzan
-https://gia.tv/data/movies/admin/publicmovies/new_adventures_of_tarzan/new_adventures_of_tarzan.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQ4MzEyMjEyNF5BMl5BanBnXkFtZTcwMDk3MjE5Mw@@._V1_SX300.jpg" group-title="Movie",Paradise Express
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Paradise%20Express
-https://gia.tv/data/movies/admin/publicmovies/paradise_express/paradise_express.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/51b49666cec4806722a90c7cc4a1449d.png?1797478234" group-title="Movie",The Pay Off
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Pay%20Off
-https://gia.tv/data/movies/admin/publicmovies/payoff/payoff.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/f4bd885663daf0dbf993b19198b3e954.png?1797478234" group-title="Movie",Roaring Roads
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Roaring%20Roads
-https://gia.tv/data/movies/admin/publicmovies/roaring_roads/roaring_roads.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/bdd1496c070d608eeacb0dff5a433cec.png?1797478234" group-title="Movie",Sensation Hunters
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Sensation%20Hunters
-https://gia.tv/data/movies/admin/publicmovies/sensation_hunters/sensation_hunters.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/16f71edf7b86f4e87ceb844a41048796.png?1797478235" group-title="Movie",Shadows of the Orient
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Shadows%20of%20the%20Orient
-https://gia.tv/data/movies/admin/publicmovies/shadows_of_the_orient/shadows_of_the_orient.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/33c31422d6a05e4162568e3692987517.png?1797478235" group-title="Movie",The Singing Cowgirl
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Singing%20Cowgirl
-https://gia.tv/data/movies/admin/publicmovies/singing_cowgirl/singing_cowgirl.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/45de96cd10a63701499ffd0a52cbdadb.jpg?1797478235" group-title="Movie",Sky Patrol
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Sky%20Patrol
-https://gia.tv/data/movies/admin/publicmovies/sky_patrol/sky_patrol.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/6a448ca89f6f772d824ba9864530a67e.png?1797478236" group-title="Movie",Songs and Saddles
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Songs%20and%20Saddles
-https://gia.tv/data/movies/admin/publicmovies/songs_and_saddles/songs_and_saddles.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTg2MjUyMjYyOV5BMl5BanBnXkFtZTgwNjM0NDAwMjE@._V1_SX300.jpg" group-title="Movie",Steamboat Bill  Jr.
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Steamboat%20Bill,%20Jr.
-https://gia.tv/data/movies/admin/publicmovies/Steamboat_Bill_Jr/Steamboat_Bill_Jr.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/3d33571165a8d9d8c129ba74653301cb.png?1797478237" group-title="Movie",Tarzan and the Green Goddess
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Tarzan%20and%20the%20Green%20Goddess
-https://gia.tv/data/movies/admin/publicmovies/tarzan_and_the_green_goddess/tarzan_and_the_green_goddess.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/3321c5852721aee4c341cb6662cafddf.png?1797478237" group-title="Movie",Telephone Operator
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Telephone%20Operator
-https://gia.tv/data/movies/admin/publicmovies/telephone_operator/telephone_operator.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/1f6cd567c6e9c29e17a20424c384d8e0.png?1797478237" group-title="Movie",The Miracle Kid
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Miracle%20Kid
-https://gia.tv/data/movies/admin/publicmovies/the_miracle_kid/the_miracle_kid.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjM0NzIyOTEzOF5BMl5BanBnXkFtZTgwMDk0MjgwMzE@._V1_SX300.jpg" group-title="Movie",They Never Come Back
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=They%20Never%20Come%20Back
-https://gia.tv/data/movies/admin/publicmovies/they_never_come_back/they_never_come_back.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/7b77a3331dfb45ec640d8cb5d0d4b918.png?1797478238" group-title="Movie",Tough to Handle
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Tough%20to%20Handle
-https://gia.tv/data/movies/admin/publicmovies/tough_to_handle/tough_to_handle.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/9d732c7091d05e2c5ead9e328ea2dbb8.png?1797478238" group-title="Movie",Undercover Agent
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Undercover%20Agent
-https://gia.tv/data/movies/admin/publicmovies/undercover_agent/undercover_agent.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/31815b7b35008ea4d2db6740480c2ce5.png?1797478239" group-title="Movie",Water Rustlers
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Water%20Rustlers
-https://gia.tv/data/movies/admin/publicmovies/water_rustlers/water_rustlers.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYmRjNWMxOWQtOGY2Yi00NjQ2LWFiZWQtYTRiNjUyZDRhOTYzL2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyNTEwNDcxNDc@._V1_SX300.jpg" group-title="Movie",West of the Divide
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=West%20of%20the%20Divide
-https://gia.tv/data/movies/admin/publicmovies/west_of_the_divide/west_of_the_divide.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/82466a84dd17526dff7dbdfcdf817b7c.png?1797478239" group-title="Movie",Women in the Night
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Women%20in%20the%20Night
-https://gia.tv/data/movies/admin/publicmovies/women_in_the_night/women_in_the_night.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNDQ5MTM0ZmYtOTQ3Ni00ZTIwLTk3MjAtZDRmODU1NDJiMDFjXkEyXkFqcGdeQXVyMDMxMjQwMw@@._V1_SX300.jpg" group-title="Movie",The Wrong Road
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Wrong%20Road
-https://gia.tv/data/movies/admin/publicmovies/wrong_road/wrong_road.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZTBiZmMzYWUtMzc3OC00ZmM2LWFiZmYtODIzMGZiOWIyZmQ0XkEyXkFqcGc@._V1_SX300.jpg" group-title="Movie",State Department: File 649
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=State%20Department:%20File%20649
-https://gia.tv/data/movies/admin/publicmovies/state_department_file_649/state_department_file_649.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/54948c6013fc5b2cbb2755ec7201e79b.png?1797478240" group-title="Movie",Two Weeks to Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Two%20Weeks%20to%20Live
-https://gia.tv/data/movies/admin/publicmovies/2_weeks_to_live/2_weeks_to_live.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/c467530c55f9edd4e175d1394884025f.png?1797478241" group-title="Movie",The Incredible Petrified World
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=The%20Incredible%20Petrified%20World
-https://gia.tv/data/movies/admin/publicmovies/TheIncrediblePetrifiedWorld/TheIncrediblePetrifiedWorld.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/616a6ef9cd667f71f747f0d8770311ff.png?1797478241" group-title="Movie",Thundering Thompson
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Thundering%20Thompson
-https://gia.tv/data/movies/admin/publicmovies/ThunderingThompson/ThunderingThompson.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/afb369061c42364b776e72c281db2a77.png?1797478242" group-title="Movie",Won in the Clouds
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Won%20in%20the%20Clouds
-https://gia.tv/data/movies/admin/publicmovies/WonInTheClouds/WonInTheClouds.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/367488458382e5ef39eeb3a97e689b5c.png?1797478242" group-title="Movie",Kentucky Blue Streak
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=Kentucky%20Blue%20Streak
-https://gia.tv/data/movies/admin/publicmovies/kentucky_blue_streak1935/kentucky_blue_streak1935.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/6e9f54f883b99f3c6b389cd251056a6d.png?1797478243" group-title="Movie",X Marks the Spot
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Action&v=X%20Marks%20the%20Spot
-https://gia.tv/data/movies/admin/publicmovies/x_marks_the_spot/x_marks_the_spot.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/images/vod-g.png" group-title="Movie",Roar of the Press
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Crime&v=Roar%20of%20the%20Press
-https://gia.tv/data/movies/admin/publicmovies/roar_of_the_press/roar_of_the_press.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/1a1b2e6134abfd351f18b2acadbf777a.png?1797479389" group-title="Movie",Jungle Man-Eaters
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Jungle%20Man-Eaters
-https://gia.tv/data/movies/admin/publicmovies/jungle_man/jungle_man.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTQyMjg2NTkzNV5BMl5BanBnXkFtZTgwODMwMDkwMzE@._V1_SX300.jpg" group-title="Movie",Mr. Reckless
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Mr.%20Reckless
-https://gia.tv/data/movies/admin/publicmovies/mr_reckless/mr_reckless.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/fd9f19fd35b083eb763374a99a8c2d5d.jpg?1797479391" group-title="Movie",Murder on the High Seas
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Murder%20on%20the%20High%20Seas
-https://gia.tv/data/movies/admin/publicmovies/murder_on_the_high_seas/murder_on_the_high_seas.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/e963fe11b6c83c0a5fb537419fe3b5d3.png?1797479392" group-title="Movie",Paradise Isle
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Paradise%20Isle
-https://gia.tv/data/movies/admin/publicmovies/paradise_isle/paradise_isle.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTkxNTU5OTM0MF5BMl5BanBnXkFtZTgwNDIyODM1MjE@._V1_SX300.jpg" group-title="Movie",Power Dive
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Power%20Dive
-https://gia.tv/data/movies/admin/publicmovies/power_dive/power_dive.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/7b591ddf389eba9fbb5d1fc5870c00d4.png?1797479394" group-title="Movie",Romance on the Run
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Romance%20on%20the%20Run
-https://gia.tv/data/movies/admin/publicmovies/romance_on_the_run/romance_on_the_run.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDllYzM0YjktYWNjOC00MjZjLWE2Y2EtOGRkMTY1N2I3MjUxXkEyXkFqcGdeQXVyMTQ2MjQyNDc@._V1_SX300.jpg" group-title="Movie",Santa Claus Conquers the Martians
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Santa%20Claus%20Conquers%20the%20Martians
-https://gia.tv/data/movies/admin/publicmovies/santa_claus_conquers_the_martians/santa_claus_conquers_the_martians.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/0229437efe3e78f1fbb197d335941948.png?1797479394" group-title="Movie",Secret Valley
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Secret%20Valley
-https://gia.tv/data/movies/admin/publicmovies/secret_valley/secret_valley.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjIyMzk1MzM2MV5BMl5BanBnXkFtZTgwMzc4NzYxNzE@._V1_SX300.jpg" group-title="Movie",Seven Were Saved
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Seven%20Were%20Saved
-https://gia.tv/data/movies/admin/publicmovies/seven_were_saved/seven_were_saved.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/ba12708e84eba4358444a58b3610664d.png?1797479395" group-title="Movie",She Gods of Shark Reef
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=She%20Gods%20of%20Shark%20Reef
-https://gia.tv/data/movies/admin/publicmovies/she_gods_of_shark_reef/she_gods_of_shark_reef.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzA5MWEwNzctMWYwOC00YTViLWFjYzMtM2MyNmY5NzNmNjRhXkEyXkFqcGdeQXVyMzUwMTgwMw@@._V1_SX300.jpg" group-title="Movie",Sherlock Holmes and the Secret Weapon
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Sherlock%20Holmes%20and%20the%20Secret%20Weapon
-https://gia.tv/data/movies/admin/publicmovies/sherlock_holmes_and_the_secret_weapon/sherlock_holmes_and_the_secret_weapon.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/d764bc7315275caa19cb5d2bf8051d5e.png?1797479396" group-title="Movie",Slander House
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Slander%20House
-https://gia.tv/data/movies/admin/publicmovies/slander_house/slander_house.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/378442604c04873e1b17ea35ad2968dc.png?1797479397" group-title="Movie",Million Dollar Kid
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Million%20Dollar%20Kid
-https://gia.tv/data/movies/admin/publicmovies/the_million_dollar_kid/the_million_dollar_kid.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/ddebdc751c4702ed5bc6115aeeb27fa4.png?1797479398" group-title="Movie",Windjammer
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Windjammer
-https://gia.tv/data/movies/admin/publicmovies/windjammer/windjammer.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/df8bed21f1400c34aad6bc56278b504a.png?1797479399" group-title="Movie",Queen of the Amazons
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Queen%20of%20the%20Amazons
-https://gia.tv/data/movies/admin/publicmovies/QueenoftheAmazons/QueenoftheAmazons.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/ab6ca484b024178f40e0e3d9ad97daf7.png?1797479399" group-title="Movie",Swamp Women
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Swamp%20Women
-https://gia.tv/data/movies/admin/publicmovies/RC_SwampWomen/RC_SwampWomen.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/8ca47dd859db3758ca79ad01aa9123cb.png?1797479400" group-title="Movie",Voyage to the Planet of Prehistoric Women
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Voyage%20to%20the%20Planet%20of%20Prehistoric%20Women
-https://gia.tv/data/movies/admin/publicmovies/VoyagetothePlanetofPrehistoricWomen/VoyagetothePlanetofPrehistoricWomen.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/fe714a7d34927b26cd10c6b0d734c617.png?1797479401" group-title="Movie",Voyage to the Prehistoric Planet
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Voyage%20to%20the%20Prehistoric%20Planet
-https://gia.tv/data/movies/admin/publicmovies/VoyagetothePrehistoricPlanet/VoyagetothePrehistoricPlanet.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/fa08f1f697a8dc2fa141e6a94e8b35b9.png?1797479401" group-title="Movie",White Pongo
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=White%20Pongo
-https://gia.tv/data/movies/admin/publicmovies/WhitePongo/WhitePongo.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/5204d88cef3102466575f867c1154e03.png?1797479402" group-title="Movie",Klondike
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Klondike
-https://gia.tv/data/movies/admin/publicmovies/klondike_1932/klondike_1932.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/05cd445e93f892b21b44039e0c6bd875.png?1797479402" group-title="Movie",Machine Gun Mama
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=Machine%20Gun%20Mama
-https://gia.tv/data/movies/admin/publicmovies/machine_gun_mama_1944/machine_gun_mama_1944.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/vod2/59ba111504e6d0a0d65de158ca968d85.png?1797479403" group-title="Movie",The Mark of Zorro
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gia.tv/vod2.php?c=Adventure&v=The%20Mark%20of%20Zorro
-https://gia.tv/data/movies/admin/publicmovies/markofzorro/markofzorro.m3u8
