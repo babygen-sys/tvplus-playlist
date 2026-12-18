@@ -214,32 +214,31 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/dsc.smil/manifest.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 https://fastlive.cctvplus.com/out\v1/8442c3bfd4c64a3984389328f6087879\index.m3u8
 
-# ----------------  ดับ รอ อนาคต
-
 #EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2023/07/History-Logo.png" group-title="ช่องทีวีต่างประเทศ",History Channel 
-#EXTVLCOPT:http-referrer=https://tvnow.st/
-#EXTVLCOPT:http-origin=https://tvnow.st
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-#https://cache0.wonvt.st/live/00l9cyk0hoy9rx0kp05s0/master.m3u8
-#EXTINF:-1 tvg-logo="https://wallpapers.com/images/hd/national-geographic-logo-3kerqur3d78tp1u4-2.jpg" group-title="ช่องทีวีต่างประเทศ",National Geographi
-#EXTVLCOPT:http-referrer=https://tvnow.st/
-#EXTVLCOPT:http-origin=https://tvnow.st
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-#https://cache0.wonvt.st/live/18r794415ngppi12qwiqy/master.m3u8
-#EXTINF:-1 tvg-logo="https://wallpapers.com/images/high/national-geographic-wild-logo-01b75pw43p5z75yb-2.png" group-title="ช่องทีวีต่างประเทศ",National Wild
-#EXTVLCOPT:http-referrer=https://tvnow.st/
-#EXTVLCOPT:http-origin=https://tvnow.st
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-#https://cache0.wonvt.st/live/1o6ikrb0riasjs1x17l0s/master.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://canale-tv.net/
+https://galandriel1.thobias001.cfd/hystor/usergendxc9g8rnd.m3u8
 
+#EXTINF:-1 tvg-logo="https://wallpapers.com/images/hd/national-geographic-logo-3kerqur3d78tp1u4-2.jpg" group-title="ช่องทีวีต่างประเทศ",National Geographi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://canale-tv.net/
+https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
+
+#EXTINF:-1 tvg-logo="https://wallpapers.com/images/high/national-geographic-wild-logo-01b75pw43p5z75yb-2.png" group-title="ช่องทีวีต่างประเทศ",National Wild
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://canale-tv.net/
+https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 
 #https://www.cableman.ru/sites/default/files/russia_today_documentary.png
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6e/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_RT_Doc.png" group-title="ช่องทีวีต่างประเทศ",RT Documentary
 https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://premium-storefronts.s3.amazonaws.com/storefronts/wildearth/assets/logo.png?t=19e4019b949" group-title="ช่องทีวีต่างประเทศ",WildEarth
 https://wildearth-adsfree-ono.amagi.tv/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://www.fishinghalloffamemn.com/wp-content/uploads/2022/02/w2f-logo-for-website.png" group-title="ช่องทีวีต่างประเทศ",wired 2 fish
 https://linear-80.frequency.stream/dist/plex/80/hls/master/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://www.sport-fishing.com/cdn/shop/files/LOGO-FISH_DAN_H_Tuna.jpg?v=1702082396&width=95" group-title="ช่องทีวีต่างประเทศ",FISHING TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
 
@@ -251,9 +250,7 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ee
 
 
 
-
 #------------------------------------------------- ช่องข่าวยอดนิยม ----------------------
-
 
 
 
@@ -333,16 +330,13 @@ https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8
 
 
 
-
 #========================================================================     Music & Radio   ****************
-
 
 
 
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US39000038W_20241125T235002SQUARE.png" group-title="Music&Radio",K-POP by CJ ENM
 
 #EXTINF:-1 tvg-id="KPOP.eu" group-title="Music&Radio" tvg-logo="https://i.postimg.cc/3wSn88pR/IMG-2092.png", New K-POP
-
 
 
 #EXTINF:-1 tvg-id="ลูกทุ่งเน็ตเวิร์ค" group-title="Music&Radio" tvg-logo="https://i.postimg.cc/3wMR6SDt/IMG-2515.png", ลูกทุ่งเน็ตเวิร์ค
@@ -513,9 +507,7 @@ https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/s
 
 
 
-
 ### ---------------------------------------  SPORTS  ======
-
 
 
 
