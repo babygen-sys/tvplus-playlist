@@ -1,4 +1,15 @@
 #EXTM3U
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/06a0e6974e3415057b9d547b6d48e40c.jpg", Avengers Doomsday (2026) อเวนเจอร์ส ดูมส์เดย์
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/Avengers-Doomsday-2026-V3-tha.mp4.m3u8
+
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/cb56a398358ebd4e52e28bfc3e9693b9.jpg", Dune Part Three (2026) ดูน ภาคสาม
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/Dune-Part-Three-2026-V1-tha.mp4.m3u8
 
 #EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://www.24hd.today/wp-content/uploads/2026/12/Proxies-2026.webp",Proxies (2026) ตัวตายตัวแทน
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
