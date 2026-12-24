@@ -34,7 +34,21 @@
 
 # =======================================================================
 
+# -------------------------------------- ezemovie
+
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202612/movie/6d3acfe3af08d7cee7861cee0eb9c2ba.jpg",Violent Night 2 (2026) คืนเดือด 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+https://vod1.stream25.com/Violent-Night-2-2026-TH-Version-1.mp4.m3u8
+
+
+
 # ----------------- 24 HD
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202612/movie/c0604d6f22152131594d3e751c7e22d7.jpg",คำสารภาพของหมอผี (2026) Confessions of a Shaman
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
+https://vdohls.com/6_SSeq-KRsqNP/playlist.m3u8
+
 #EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://www.24hd.fun/wp-content/uploads/2026/12/The-Cat-In-The-Hat-2026.webp",The Cat In The Hat (2026) เหมียวแคทใส่หมวกโก้
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
