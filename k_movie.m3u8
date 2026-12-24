@@ -34,8 +34,19 @@
 # =======================================================================
 
 
------------------------------------------------  ezmovie
 
+-----------------------------------------------  ezmovie
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202611/movie/00233bc2e14dc3f0ffc14385f2d52406.jpg", The Hunchback Soul of Paris (2026) กาซีโมโด จิตวิญญาณแห่งปารีส
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/The-Hunchback-Soul-of-Paris-2026-tha.mp4.m3u8
+
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202611/movie/1f59f199f37777ac211310ff1ec9f9e0.jpg", สรรพลี้หวน (2026) Sap Pa Lee Huan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/Sap-Pa-Lee-Huan-2026-tha.mp4.m3u8
 
 #EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202611/movie/c16751a65e313897f24d060ea3f0ba2c.jpg",เกมเดิมพันชีวิต The Mosquito Bowl (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
