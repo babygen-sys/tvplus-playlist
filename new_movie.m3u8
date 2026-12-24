@@ -34,8 +34,12 @@
 
 # =======================================================================
 
+# ----------------- 24 HD
+#EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://www.24hd.fun/wp-content/uploads/2026/12/The-Cat-In-The-Hat-2026.webp",The Cat In The Hat (2026) เหมียวแคทใส่หมวกโก้
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
+https://vdohls.com/hsX-Son_qkODG/playlist.m3u8
 
-# ----------------------------------------
 #EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://www.24hd.today/wp-content/uploads/2026/12/Ray-Gunn-2026.webp",Ray Gunn (2026) เรย์ กันน์
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
@@ -45,7 +49,8 @@ https://vdohls.com/ix7_noZ2-2NJc/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
 https://vdohls.com/mv6DL5-Nv1_UR/playlist.m3u8
-# --------------------------------------
+
+# -------------------------------------- ezemovie
 
 #EXTINF:-1 group-title="หนังใหม่" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/06a0e6974e3415057b9d547b6d48e40c.jpg", Avengers Doomsday (2026) อเวนเจอร์ส ดูมส์เดย์
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
