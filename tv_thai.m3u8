@@ -11,6 +11,8 @@ https://api.plus-server.sbs/adt_th.php?ch=ch5
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8kMvzGt1/IMG-2393.png" group-title="ช่องทีวีไทย",CH7 HD
+#EXTVLCOPT:http-referrer=https://www.ch7.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live-cdn.ch7.com/out/v1/eafeb02c55b64a15b278b1e66c7fc776/playlist_9.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8kMvzGt1/IMG-2393.png" group-title="ช่องทีวีไทย",CH7 HD
 #EXTVLCOPT:http-user-agent=libmpv
@@ -87,6 +89,8 @@ http://3bb.engatetv.com:25461/live/hstn/line/11.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/GMM_One_2015.png/revision/latest?cb=20170627120817" group-title="ช่องทีวีไทย",ONE 31 HD
 #EXTVLCOPT:http-user-agent=libmpv
 http://3bb.engatetv.com:25461/live/hstn/line/16.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1b/GMM_One_2015.png/revision/latest?cb=20170627120817" group-title="ช่องทีวีไทย",ONE 31 HD
+https://fastly.live.brightcove.com/6393158620112/ap-southeast-1/6415628290001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicWN6dGF6LmVncmVzcy5wcHRpOHciLCJhY2NvdW50X2lkIjoiNjQxNTYyODI5MDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1NjI4MjkwMDAxIl0sImp0aSI6IjYzOTMxNTg2MjAxMTIifQ.Pv-kHDlJaV05HiJ2AQmS3PnV2ZQg7ovszKptAGg1EN0/playlist-hls.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/vi/5/52/GMM_25_Logo_dai_truyen_hinh.png" group-title="ช่องทีวีไทย",GMM25
 #EXTVLCOPT:http-referrer=https://www.adintrend.tv/
