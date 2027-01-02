@@ -34,8 +34,34 @@
 # =======================================================================
 
 
+-----------------------------------------------  ezmovie
+
+#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/4ad85bb56215d4484b629c6709d91080.jpg", The Eyes (2026) ในตาฆาตกร
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/The-Eyes-2026-sub.mp4.m3u8
+
+#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/7af1f9f603b906aac9bf7916a3cc2b6c.jpg", Colony (2026) ยึดร่างคลั่ง
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/Colony-2026-tha.mp4.m3u8
+
+#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/strip/202611/movie/c7e9a9113c8fd56c3f778928f93f43dc.jpg", Salmokji Whispering Water (2026) ซัลมกจี สตรีทวิว...สยองต้องสาป
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/Salmokji-Whispering-Water-2026-tha.mp4.m3u8
+
+#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/strip/202611/movie/24ec3c9a70b9a8f902686f7ce9d1b31d.jpg", Street Fighter (2026) สตรีท ไฟเตอร์
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://bbk100.xyz/
+#EXTVLCOPT:http-origin=https://bbk100.xyz
+https://vod1.stream25.com/Street-Fighter-2026-tha.mp4.m3u8
 
 -----------------------------------------------  ezmovie
+
 #EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/strip/202611/movie/00233bc2e14dc3f0ffc14385f2d52406.jpg", The Hunchback Soul of Paris (2026) กาซีโมโด จิตวิญญาณแห่งปารีส
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
