@@ -34,8 +34,8 @@
 # =======================================================================
 
 
------------------------------------------------  ezmovie
 
+# 2/1/70 
 #EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/strip/202612/movie/4ad85bb56215d4484b629c6709d91080.jpg", The Eyes (2026) ในตาฆาตกร
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
@@ -59,8 +59,6 @@ https://vod1.stream25.com/Salmokji-Whispering-Water-2026-tha.mp4.m3u8
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
 #EXTVLCOPT:http-origin=https://bbk100.xyz
 https://vod1.stream25.com/Street-Fighter-2026-tha.mp4.m3u8
-
------------------------------------------------  ezmovie
 
 #EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/strip/202611/movie/00233bc2e14dc3f0ffc14385f2d52406.jpg", The Hunchback Soul of Paris (2026) กาซีโมโด จิตวิญญาณแห่งปารีส
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -239,11 +237,6 @@ https://vod1.stream25.com/The-Djinns-Curse-2-2026-tha.mp4.m3u8
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
 https://vod1.stream25.com/Runner-2026-V1-tha.mp4.m3u8
 
-#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/strip/202610/movie/ba71aaf24e94185ecc5e50c673de32ed.jpg", Street Fighter (2026) สตรีท ไฟเตอร์
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://bbk100.xyz/
-https://vod1.stream25.com/Street-Fighter-2026-V1-tha.mp4.m3u8
-
 #EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/strip/202610/movie/63cf630978fd99bec2d4cd67c8a67d51.jpg", Onslaught (2026) เหนือมนุษย์หลุดนรก
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
@@ -394,41 +387,6 @@ https://vod1.stream25.com/Hoppers-2026-TH.mp4.m3u8
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
 https://vod1.stream25.com/Minions-Monsters-2026-tha.mp4.m3u8
 
-#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202610/movie/63cf630978fd99bec2d4cd67c8a67d51.jpg",Onslaught (2026) เหนือมนุษย์หลุดนรก
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://bbk100.xyz/
-https://vod1.stream25.com/Onslaught-2026-sub.mp4.m3u8
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202610/movie/96bda9bd011650ae4885485636a1825b.jpg",Now You See Me 3 (2025) อาชญากลปล้นโลก 3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://bbk100.xyz/
-https://vod1.stream25.com/Now-You-See-Me-3-2025-tha.mp4.m3u8
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202610/movie/8713da8732b714f0d8a8d53bd9b680b5.jpg",สิงห์เหนือ เสือใต้ (2026) Thai Fighters
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://bbk100.xyz/
-https://vod1.stream25.com/Thai-Fighters-2026-tha.mp4.m3u8
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202610/movie/f81def5ef23a992985d212861e24e005.jpg",Moana (2026) โมอาน่า
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://bbk100.xyz/
-https://vod1.stream25.com/Moana-2026-tha.mp4.m3u8
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202608/movie/17e7280036265a3028e9229a361e1985.jpg",Michael (2026) ไมเคิล
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://bbk100.xyz/
-https://vod1.stream25.com/Michael-2026-tha.mp4.m3u8
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202610/movie/85e7957231f9528633989e2a77612ccd.jpg", (2026) ของแขก 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://bbk100.xyz/
-https://vod1.stream25.com/The-Djinns-Curse-2-2026-tha.mp4.m3u8
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202610/movie/b6f0145d57c00efdffa4d124a0f284d8.jpg",Scream 7 (2026) หวีดสุดขีด 7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://bbk100.xyz/
-https://vod1.stream25.com/Scream-7-2026-tha.mp4.m3u8
-
 #EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202511/movie/96c6603efd67bf2a9e53f05facbc28a8.jpg",In Your Dreams (2025) ผจญภัยในฝัน
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
@@ -439,77 +397,20 @@ https://vod1.stream25.com/In-Your-Dreams-2025-tha.mp4.m3u8
 #EXTVLCOPT:http-referrer=https://bbk100.xyz/
 https://vod1.stream25.com/Toy-Story-5-2026-tha.mp4.m3u8
 
-#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202610/movie/a46ffb626e549e88308e0738177dc627.jpg",Animals (2026) เดรัจฉานสัญชาตญาณดิบ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://bbk100.xyz/
-https://vod1.stream25.com/Animals-2026-tha.mp4.m3u8
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202610/movie/1b0126015b90d487d8ae9f4c07127fa3.jpg",Matchbox The Movie (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://bbk100.xyz/
-https://vod1.stream25.com/Matchbox-The-Movie-2026-sub.mp4.m3u8
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://bbk100.xyz/media/cache/movie_sm/202610/movie/9dea1b8cfc1ab661da20ecbabae3bcc9.jpg",Brothers Under Fire (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://bbk100.xyz/
-https://vod1.stream25.com/Brothers-Under-Fire-2026-tha.mp4.m3u8
-
 #EXTINF:-1 group-title="Movie" tvg-logo="https://kahirihome.com/wp-content/uploads/2026/10/wil-%E0%B8%A7%E0%B8%B4%E0%B8%A5-2024-300x450-1.webp",WIL วิล (2024)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://playerufa9.com/20261008/29IjEgOJ/index.m3u8
-
-
-# ------------------------------------------------------------------------------------------
-
 
 #EXTINF:-1 group-title="Movie" tvg-logo="https://wsrv.nl/?url=https://www.24hd.today/wp-content/uploads/2026/10/Death-Whisperer-Saming-the-Werebeast-2026.webp",ธี่หยด สมิงเขาขวาง
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
 https://vdohls.com/3P4_g-x0RnVy9/playlist.m3u8
 
-#EXTINF:-1 group-title="Movie" tvg-logo="https://wsrv.nl/?url=https://www.24hd.today/wp-content/uploads/2026/05/Haunted-Universities-4-2026.webp",เทอม 4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
-https://vdohls.com/WUud03_3LM-gp/playlist.m3u8
-
-
-# ------------------------------------------------------------------------------------------
-
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/10/60ba4df803ed47f9c9be10ceeb199083.jpg",พี่บึ้ก… โคตรคน ชนนรก
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://movietofree.sbs/
-https://vod1.stream25.com/Runner-2026-V1-sub.mp4.m3u8
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/09/6aa3602c1b30f58c2855133773187270.jpg",ยูนาบอมเบอร์
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://movietofree.sbs/
-https://vod1.stream25.com/Unabomber-2026-tha.mp4.m3u8
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/09/e2f35d292decd80063b5e2494505dfe3.jpg",อีแหล่ แอรี่ เกาหลี โอปป้า (2026) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://movietofree.sbs/
-https://vod1.stream25.com/Airy-in-Busan-2026-tha.mp4.m3u8
-
-# --------------------------------------------------------------------
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://moviesdoofree.com/wp-content/uploads/2026/06/2-8.jpg",ซูเปอร์เกิร์ล พากย์ไทย
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://moviesdoofree.com/
-https://m3u8data.com/movie/M15839.mp4/playlist.m3u8
-#EXTINF:-1 group-title="Movie" tvg-logo="https://moviesdoofree.com/wp-content/uploads/2026/09/3-3.jpg",มหาภัยสุดถนนโอ๊ค
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://moviesdoofree.com/
-https://m3u8data.com/movie/M15930.mp4/playlist.m3u8
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/09/766fdff44d6d0f15b7f9e3f8d53d9912.jpg",สาปเมือง (2026) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://movietofree.sbs/
-https://dumoviefree.com/cdn/hls/31c054a5685bcd20f5e1223fd15bd298/master.txt?s=1&d=
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/09/6605799a9beece351fdd9c80dc829222.jpg",Resident Evil (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://dumoviefree.com/cdn/hls/990758bfa9ea21c871f4fb98ad5f5580/master.txt?s=1&d=
+
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/09/529866a08f7cab2fc200c848cd78dd33.jpg",ราชา ศิวาจี มหาราชนักรบ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
@@ -519,23 +420,27 @@ https://dumoviefree.com/cdn/hls/4aab731f8ac9dddba73d0aef824b7475/master.txt?s=1&
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/Alpha-2026-sub.mp4.m3u8
+
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/09/a65cd4af4606ac9d396a5833d005f2a7.jpg",คดี ลึก ตึก ลับ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/Vanishing-Point-2026-tha.mp4.m3u8
+
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/09/93f2074547d7434f543c5a8b5a00dcd2.jpg",เห้งเจียแจ๊ส (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/The-Monkey-Hero-2026-tha.mp4.m3u8
+
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/09/a5bed00d0e229018e58b6f3d9fe915b3.jpg", แรงดึงดูดระหว่างเรา
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/Drawn-Together-2026-tha.mp4.m3u8
+
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/09/04484997655c839086f105dc37e39855.jpg",Mayday (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/Mayday-2026-sub.mp4.m3u8
-# --------------------------
+
 #EXTINF:-1 group-title="Movie" tvg-logo="https://www.123-hda.com/wp-content/uploads/2026/09/Dear-You-2026-%E0%B8%88%E0%B8%94%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2-300x450.png",จดหมายรักถึงอาม่า
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://main.123hd-serie.com/index_th.php?id=6b89a76500e99552777f9e67&backup=0
@@ -545,6 +450,7 @@ https://main.24playerhd.com/m3u8/e719eb6218d2d9003af1987b/e719eb6218d2d9003af198
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/The-Runner-2026-tha.mp4.m3u8
+
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/09/9e9a785925673c7c95407a04dd4bdb92-1.jpg",เสียงกระซิบ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
@@ -554,28 +460,31 @@ https://vod1.stream25.com/The-Whisper-Man-2026-tha.mp4.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/Gohan-2026-tha.mp4.m3u8
+
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/08/3bdaf802599eb6f4954faedac6666b64-1.jpg",Project Y (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/Project-Y-2026-sub.mp4.m3u8
+
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/08/bf5a9c2cc71156b0d7b8f78750255b0f.jpg",แฝดล้างเพลิงแค้น
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/Is-God-Is-2026-tha.mp4.m3u8
+
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/08/60582806b911c5be51c8d585bc5da168-1.jpg",เผชิญหน้า เอล ชาโป
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/Facing-El-Chapo-2026-tha.mp4.m3u8
+
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/08/581d6764bc5ece8bc9d9f1020a7b2797.jpg",ราคี (2026) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/The-Stain-2026-tha.mp4.m3u8
+
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/08/a475460011e5705de761c84a9caf3513-1.jpg",สาปรักคลั่งหลอน
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/Obsession-2026-sub.mp4.m3u8
-
-# -------------------------------------------  123hd
 
 #EXTINF:-1 group-title="Movie" tvg-logo="https://www.123-hdx.com/wp-content/uploads/2026/08/Chompoo-Lost-Forgotten-2026-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%8A%E0%B8%A1%E0%B8%9E%E0%B8%B9%E0%B9%88-%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B8%AB%E0%B8%B2%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%96%E0%B8%B9%E0%B8%81%E0%B8%A5%E0%B8%B7%E0%B8%A1-300x450.png",ทดสอบ  คดีชมพู่ เด็กหายที่ถูกลืม
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -587,7 +496,6 @@ https://main.123hd-serie.com/m3u8/ff4649a85ac30728ff98fc3b/ff4649a85ac30728ff98f
 #EXTVLCOPT:http-referrer=https://main.123hd-serie.com/index_th.php?id=6b89a76500e99552777f9e67&backup=0
 https://main.123hd-serie.com/m3u8/f1c8cfbeae60cc925ffe51ad/f1c8cfbeae60cc925ffe51ad438.m3u8
 
-#----------------------------------------------- movietofree
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/08/02e40957c58f910f5c041242b1d89966.jpg",No sub (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
@@ -598,19 +506,16 @@ https://vod1.stream25.com/Lucky-Strike-2026-sub.mp4.m3u8
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/Blades-of-The-Guardians-2026-tha.mp4.m3u8
 
-# ---------------- 123hd
 #EXTINF:-1 group-title="Movie" tvg-logo="https://www.24hd.vip/wp-content/uploads/2026/08/PAW-Patrol-The-Dino-Movie-2026.webp",ขบวนการเจ้าตูบสี่ขา
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://main.123hd-serie.com/index_th.php?id=6b89a76500e99552777f9e67&backup=0
 https://main.123hd-serie.com/m3u8/2029ad0eb81e00f069d05da0/2029ad0eb81e00f069d05da0438.m3u8
 
-# ----------------- www.24hd.vip
 #EXTINF:-1 group-title="Movie" tvg-logo="https://www.24hd.vip/wp-content/uploads/2026/08/Nando-Between-Two-Worlds-A-Sintonia-Film-2026.webp",ทางสู่ฝันของนานโด
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
 https://vdohls.com/vc-Ftj_6RYRS9/playlist.m3u8
 
-# ---------------- movie to free
 #EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.imgferry.com/uploads/2026/07/09447bd8cf24dfb36d372976558b323c-3.jpg",บันทึกสุดท้ายของจอมโจร
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
@@ -661,12 +566,10 @@ https://static.vdohls.com/LQ-x0_WSIRv1z/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://movietofree.sbs/
 https://vod1.stream25.com/Pretty-Crazy-2025-TH.mp4.m3u8
 
-# -------------------------- moviedofree
 #EXTINF:-1 group-title="Movie" tvg-logo="https://www.24hd.vip/wp-content/uploads/2026/08/Mor-Lam-Rhythm-2026.webp",อ้ายต้าววเอวหวาน ระเบียบวาทะศิลป์
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://m3u8data.com/movie/M15881.mp4/playlist.m3u8
 
-# -------------------------- www.24hd.vip
 #EXTINF:-1 group-title="Movie" tvg-logo="https://www.24hd.vip/wp-content/uploads/2026/08/Pati-Patni-Aur-Woh-Do-2026.webp",สามี ภรรยา และยัยสองสาวตัวป่วน
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
@@ -707,11 +610,9 @@ https://vdohls.com/bS8DhLl_g-T8j/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
 https://vdohls.com/me4_Vu-xbxvNj/playlist.m3u8
 
-# ----------------------------------------------- moviesdoofree 
 #EXTINF:-1 group-title="Movie" tvg-logo="https://moviesdoofree.com/wp-content/uploads/2026/07/2-4.jpg", เกมพร้อมตาย2 
 https://m3u8haha.com/movie/M15848.mp4/playlist.m3u8
 
-# --------------------------------------------------------
 #EXTINF:-1 group-title="Movie" tvg-logo="https://www.24hd.vip/wp-content/uploads/2026/07/The-Missing-Piece-2015-e1785205405796.webp",The Missing Piece (2015)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
@@ -762,22 +663,11 @@ https://vdohls.com/17ySE-y2S_DRG/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
 https://vdohls.com/bz3SK_Kc-Vg4X/playlist.m3u8
 
-#EXTINF:-1 group-title="Movie" tvg-logo="https://www.24hd.vip/wp-content/uploads/2026/07/Is-God-Is-2026.webp",แฝดล้างเพลิงแค้น Is God Is (2026) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
-https://vdohls.com/vMrQq_yDV-oIA/playlist.m3u8
-
-#EXTINF:-1 group-title="Movie" tvg-logo="https://www.24hd.vip/wp-content/uploads/2026/07/Moana-2026.webp",โมอาน่า Moana (2026) 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
-https://vdohls.com/0AF-wa9iPQ_sW/playlist.m3u8
-
 #EXTINF:-1 group-title="Movie" tvg-logo="https://037-hdtv.com/wp-content/uploads/2026/04/%E0%B9%81%E0%B8%9E%E0%B8%99%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B9%89%E0%B8%87%E0%B8%A2%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9F%E0%B8%B1%E0%B8%94-%E0%B8%9E%E0%B8%B2%E0%B8%81%E0%B8%A2%E0%B9%8C%E0%B9%84%E0%B8%97%E0%B8%A2-Panda-Plan-2-The-Magical-Tribe.webp",แพนด้าเด้งยกกำลังฟัด(พากย์ไทย)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
 https://vdohls.com/Z2h_dY-NJFnAX/playlist.m3u8
 
-#-------------------------------------------------
 #EXTINF:-1 group-title="Movie" tvg-logo="https://www.24hd.vip/wp-content/uploads/2026/07/Golden-Kamuy-Assault-on-Abashiri-Prison-2026.webp",โกลเดนคามุย 3 การจู่โจมคุกอะบาชิริ Golden Kamuy Assault on Abashiri Prison (2026) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
@@ -798,8 +688,6 @@ https://vdohls.com/tj3qgxrgqrps5vf/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
 https://vdohls.com/7M0l-9D39o_6d/playlist.m3u8
 
-
-#----------------------------------------------------------------- 24hd.vip ---------------------------------------------------
 #EXTINF:-1 tvg-logo="https://www.24hd.vip/wp-content/uploads/2026/06/Black-Sheep-The-Fate-of-Corruption-II-2026-e1782788578354.webp" group-title="Movie",แกะดำ (2026) 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
@@ -825,7 +713,6 @@ https://vdohls.com/8_L77Bh7f-mMp/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
 https://vdohls.com/8FTT-1YAu_myq/playlist.m3u8
 
-#-------------------------------------------------------------------------------------------------------------------
 #EXTINF:-1 tvg-logo="https://statics-01.quackquackcdn.com/b0194620-1426-53f1-912a-ed7e671b5bc3/poster.jpg" group-title="Movie",คุณสามีส์ช่วยด้วย Husbands in Action (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
@@ -856,7 +743,7 @@ https://playerufa2.com/20260612/wMQ1Uf71/2000kb/hls/index.m3u8
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
 https://playerufa2.com/20260615/o7E8h5YK/2000kb/hls/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://kahirihome.com/wp-content/uploads/2026/06/the-scarecrow-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B8%8E%E0%B8%B1%E0%B8%94-2026.webp" group-title="Movie",หุ่นลวงเชือด The Scarecrow(2026)
+#EXTINF:-1 tvg-logo="https://kahirihome.com/wp-content/uploads/2026/06/the-scarecrow-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B8%8A%E0%B8%B7%E0%B8%AD%E0%B8%94-2026.webp" group-title="Movie",หุ่นลวงเชือด The Scarecrow(2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
 https://playerufa2.com/20260617/AP9lOgRQ/2000kb/hls/index.m3u8
@@ -866,7 +753,6 @@ https://playerufa2.com/20260617/AP9lOgRQ/2000kb/hls/index.m3u8
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
 https://vdohls.com/l1Z_Kob-AY79u/playlist.m3u8
 
-#--------------------------------------------------------------------------------------
 #EXTINF:-1 tvg-id="Scream.7.2026" tvg-name="Scream 7 หวีดสุดขีด 7 (2026)" tvg-logo="https://www.24hd.vip/wp-content/uploads/2026/03/Scream-7-2026.webp" group-title="Movie",หวีดสุดขีด 7 Scream 7 (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
@@ -1059,7 +945,6 @@ https://vdohls.com/H_NIDT-g8pJMi/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://player77hdfree.xyz/
 https://vdohls.com/DLy-PFuetP_XB/playlist.m3u8
 
-#  ==========================================================  moviesdoofree 
 #EXTINF:-1 tvg-name="อนงค์ 2..สามสี่ชาติ" group-title="Movie" tvg-logo="https://statics-01.duckduckcdn.com/96faa690-5174-5903-8f73-c67672267596/poster.jpg",อนงค์ 2..สามสี่ชาติ
 https://m3u8data.com/movie/M15721.mp4/playlist.m3u8
 
